@@ -41,3 +41,12 @@
     text-align: center;
   }
 }
+
+[dir="rtl"] .footer-links a:hover {
+  transform: translateX(-4px);
+}
+
+[dir="rtl"] .footer-links a {
+  direction: ltr;
+  justify-content: flex-end;
+}
