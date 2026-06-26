@@ -116,8 +116,14 @@
 
         .styles-grid {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: repeat(2, 1fr);
             gap: var(--space-4);
+        }
+
+        @media (min-width: 1440px) {
+            .styles-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
         }
 
         @media (max-width: 768px) {
@@ -126,17 +132,6 @@
             }
 
             .process-grid>div:last-child {
-                grid-column: 1 / span 2;
-                justify-self: center;
-                width: 100%;
-                max-width: 340px;
-            }
-
-            .styles-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .styles-grid>div:last-child {
                 grid-column: 1 / span 2;
                 justify-self: center;
                 width: 100%;
@@ -161,12 +156,6 @@
 
             .styles-grid {
                 grid-template-columns: 1fr;
-            }
-
-            .styles-grid>div:last-child {
-                grid-column: auto;
-                width: auto;
-                max-width: none;
             }
         }
     </style>

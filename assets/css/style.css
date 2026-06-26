@@ -317,6 +317,26 @@ small { font-size: var(--size-caption); font-weight: var(--weight-caption); }
   background-color: var(--card-bg);
 }
 
+.social-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  color: var(--text-color);
+  transition: var(--transition);
+}
+
+.social-btn:hover {
+  background-color: var(--primary-color) !important;
+  border-color: var(--primary-color) !important;
+  color: #ffffff !important;
+  transform: translateY(-4px);
+}
+
 .hamburger {
   display: none;
   flex-direction: column;
@@ -407,6 +427,32 @@ small { font-size: var(--size-caption); font-weight: var(--weight-caption); }
 
 .services-grid {
   grid-template-columns: repeat(3, 1fr) !important;
+}
+
+@media (max-width: 1023px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .services-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: var(--space-8);
+  align-items: flex-start;
+}
+
+@media (max-width: 767px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* Cards */
@@ -676,6 +722,77 @@ small { font-size: var(--size-caption); font-weight: var(--weight-caption); }
 
 .animate-float {
   animation: float 6s ease-in-out infinite;
+}
+
+/* ===== Page Header Floating Decorations ===== */
+.page-header {
+  position: relative;
+  overflow: hidden;
+}
+.page-header > .container {
+  position: relative;
+  z-index: 2;
+}
+.header-floaters {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 100%;
+  max-height: 440px;
+  z-index: 1;
+  pointer-events: none;
+  overflow: hidden;
+}
+.header-floaters .floater {
+  position: absolute;
+  display: block;
+  will-change: transform;
+}
+.header-floaters .floater.blob {
+  border-radius: 50%;
+  background: var(--primary-color);
+  opacity: 0.08;
+  filter: blur(2px);
+}
+.header-floaters .floater.ring {
+  border-radius: 50%;
+  border: 2px solid var(--primary-color);
+  opacity: 0.16;
+}
+.header-floaters .floater.icon {
+  color: var(--primary-color);
+  opacity: 0.18;
+  line-height: 1;
+}
+
+/* Position + motion per floater */
+.header-floaters .f1 { top: 22%;  left: 7%;   width: 96px; height: 96px; animation: floatA 7s ease-in-out infinite; }
+.header-floaters .f2 { top: 30%;  right: 11%; width: 58px; height: 58px; animation: floatB 9s ease-in-out infinite; }
+.header-floaters .f3 { top: 18%;  right: 24%; font-size: 40px; animation: floatC 8s ease-in-out infinite; }
+.header-floaters .f4 { bottom: 18%; right: 8%; width: 70px; height: 70px; animation: floatB 10s ease-in-out infinite 0.6s; }
+.header-floaters .f5 { bottom: 22%; left: 13%; font-size: 32px; animation: floatA 7.5s ease-in-out infinite 0.3s; }
+
+@keyframes floatA {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(0, -18px); }
+}
+@keyframes floatB {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  50%      { transform: translate(12px, -14px) rotate(10deg); }
+}
+@keyframes floatC {
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-14px, -12px); }
+}
+
+@media (max-width: 600px) {
+  .header-floaters .f3,
+  .header-floaters .f4 { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .header-floaters .floater { animation: none; }
 }
 
 .delay-1 { animation-delay: 0.1s; }
@@ -1011,5 +1128,50 @@ small { font-size: var(--size-caption); font-weight: var(--weight-caption); }
   .about-hero-grid > .cinematic-frame {
     order: -1;
   }
+}
+
+.before-after-grid {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: var(--space-4);
+  align-items: center;
+}
+
+@media (max-width: 767px) {
+  .before-after-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-3);
+  }
+  .before-after-grid .ph-arrow-right {
+    transform: rotate(90deg);
+  }
+}
+
+.brands-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: var(--space-4);
+  align-items: center;
+}
+
+@media (max-width: 1023px) {
+  .brands-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .brands-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.email-link {
+  transition: var(--transition);
+}
+
+.email-link:hover {
+  color: #2dd4bf !important;
+  opacity: 0.85;
 }
 

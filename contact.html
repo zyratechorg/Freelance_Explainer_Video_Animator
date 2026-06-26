@@ -1,19 +1,22 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
+
 <head>
     <meta charset="UTF-8">
     <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Reach Me | StoryMotion</title>
-    <meta name="description" content="Ready to start your explainer video project? Reach out to me directly to discuss timelines, pricing, and process.">
-    
+    <meta name="description"
+        content="Ready to start your explainer video project? Reach out to me directly to discuss timelines, pricing, and process.">
+
     <!-- CSS -->
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/rtl.css">
-    
+
     <!-- Phosphor Icons -->
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
 </head>
+
 <body>
 
     <!-- Header -->
@@ -22,7 +25,7 @@
             <a href="index.html" class="logo">
                 <img src="assets/images/logo.svg" alt="StoryMotion" height="60" style="display:block;">
             </a>
-            
+
             <nav class="desktop-only">
                 <ul class="nav-links">
                     <li><a href="index.html" class="nav-link">Home</a></li>
@@ -33,7 +36,7 @@
                     <li><a href="blog.html" class="nav-link">Blog</a></li>
                 </ul>
             </nav>
-            
+
             <div class="nav-actions">
                 <div class="desktop-only" style="display: flex; gap: 8px; align-items: center;">
                     <button class="action-btn theme-toggle" aria-label="Toggle Dark Mode">
@@ -44,7 +47,7 @@
                     </button>
                     <a href="contact.html" class="btn btn-primary">Reach Me</a>
                 </div>
-                
+
                 <button class="hamburger" aria-label="Open Menu">
                     <span></span>
                     <span></span>
@@ -67,7 +70,8 @@
             <li><a href="process.html" class="nav-link">Process</a></li>
             <li><a href="about.html" class="nav-link">About</a></li>
             <li><a href="blog.html" class="nav-link">Blog</a></li>
-            <li><a href="contact.html" class="nav-link active" style="color: var(--primary-color); font-weight: 500;">Reach Me</a></li>
+            <li><a href="contact.html" class="nav-link active"
+                    style="color: var(--primary-color); font-weight: 500;">Reach Me</a></li>
         </ul>
         <div class="drawer-actions">
             <button class="action-btn theme-toggle" aria-label="Toggle Dark Mode">
@@ -80,34 +84,113 @@
     </div>
 
     <main>
-        <section class="section" style="padding-top: 160px; min-height: 100vh;">
+        <!-- Page Header -->
+        <section class="section page-header"
+            style="padding-top: 160px; background-color: var(--card-bg); border-bottom: 1px solid var(--border-color);">
+            <div class="header-floaters" aria-hidden="true">
+                <span class="floater blob f1"></span>
+                <span class="floater ring f2"></span>
+                <span class="floater icon f3"><i class="ph ph-paper-plane-tilt"></i></span>
+                <span class="floater blob f4"></span>
+                <span class="floater icon f5"><i class="ph ph-chat-circle-dots"></i></span>
+            </div>
+            <div class="container text-center">
+                <h1 class="animate-fade-up">Reach Me</h1>
+                <p class="lead animate-fade-up delay-1" style="max-width: 600px; margin-inline: auto;">Ready to start
+                    your explainer video project? Reach out to me directly to discuss timelines, pricing, and process.
+                </p>
+            </div>
+        </section>
+
+        <section class="section" style="padding-top: var(--space-8); padding-bottom: var(--space-8);">
             <div class="container">
-                <div style="display: grid; grid-template-columns: 1fr 1.2fr; gap: var(--space-8); align-items: flex-start;">
-                    
+                <div class="contact-grid">
+
+                    <!-- Contact Form -->
+                    <div class="card animate-fade-up" style="text-align: left; align-items: stretch;">
+                        <h3 class="mb-4">Send a Message</h3>
+
+                        <div id="formSuccess" class="form-success">
+                            <i class="ph-fill ph-check-circle" style="margin-right: 8px;"></i> Got it! I'll be in touch
+                            within 24 hours.
+                        </div>
+
+                        <form id="contactForm" action="https://formspree.io/f/placeholder" method="POST" novalidate>
+                            <div class="form-group">
+                                <label for="name" class="form-label">Name <span
+                                        style="color: var(--error-color);">*</span></label>
+                                <input type="text" id="name" name="name" class="form-control" placeholder="">
+                                <div class="error-message">Please enter your name.</div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email <span
+                                        style="color: var(--error-color);">*</span></label>
+                                <input type="email" id="email" name="email" class="form-control" placeholder="">
+                                <div class="error-message">Please enter a valid email address.</div>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone" class="form-label">Phone No <span
+                                        style="color: var(--error-color);">*</span></label>
+                                <input type="number" id="phone" name="phone" class="form-control" placeholder="">
+                                <div class="error-message">Please enter a valid phone number.</div>
+                            </div>
+                            <div class="form-group">
+                                <label for="projectType" class="form-label">Project Type</label>
+                                <select id="projectType" name="projectType" class="form-control"
+                                    style="appearance: none; background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%231B5E6B%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E'); background-repeat: no-repeat; background-position: right 16px center; background-size: 12px;">
+                                    <option value="SaaS">SaaS Explainer</option>
+                                    <option value="E-learning">E-learning Course</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message" class="form-label">Message <span
+                                        style="color: var(--error-color);">*</span></label>
+                                <textarea id="message" name="message" class="form-control" rows="5"
+                                    placeholder="Tell me about your product and what you're trying to achieve..."></textarea>
+                                <div class="error-message">Please provide some details about your project.</div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                        </form>
+                    </div>
+
                     <!-- Contact Info -->
-                    <div class="animate-fade-up">
-                        <h1 class="mb-4">Let's Make Something</h1>
-                        <p class="lead mb-6">Whether you have a rough idea or a final script, I'd love to hear about it.</p>
-                        
+                    <div class="animate-fade-up delay-1"
+                        style="display: flex; flex-direction: column; align-items: center; text-align: center;">
+                        <h2 class="mb-4">Let's Make Something</h2>
+                        <p class="lead mb-6" style="max-width: 480px; margin-inline: auto;">Whether you have a rough
+                            idea or a final script, I'd love to hear about it.</p>
+
                         <div style="margin-bottom: var(--space-6);">
                             <span class="availability-badge mb-4">
-                                <span class="status-dot available"></span> Currently available for projects starting next month
+                                <span class="status-dot available"></span> Currently available for projects starting
+                                next month
                             </span>
                         </div>
-                        
-                        <div style="display: flex; flex-direction: column; gap: var(--space-4);">
-                            <div style="display: flex; gap: 16px; align-items: center;">
-                                <div style="width: 48px; height: 48px; border-radius: 50%; background: var(--card-bg); display: flex; align-items: center; justify-content: center; border: 1px solid var(--border-color);">
-                                    <i class="ph ph-envelope-simple" style="font-size: 24px; color: var(--primary-color);"></i>
+
+                        <div
+                            style="display: flex; flex-direction: column; gap: var(--space-4); align-items: center; width: 100%;">
+                            <div
+                                style="display: flex; gap: 16px; align-items: center; text-align: left; width: fit-content;">
+                                <div
+                                    style="width: 48px; height: 48px; border-radius: 50%; background: var(--card-bg); display: flex; align-items: center; justify-content: center; border: 1px solid var(--border-color);">
+                                    <i class="ph ph-envelope-simple"
+                                        style="font-size: 24px; color: var(--primary-color);"></i>
                                 </div>
                                 <div>
                                     <strong style="display: block;">Email Me Directly</strong>
-                                    <a href="mailto:hello@storymotion.co" style="color: var(--text-muted);">hello@storymotion.co</a>
+                                    <a href="mailto:hello@storymotion.co"
+                                        style="color: var(--text-muted);">hello@storymotion.co</a>
                                 </div>
                             </div>
-                            
-                            <div style="display: flex; gap: 16px; align-items: center;">
-                                <div style="width: 48px; height: 48px; border-radius: 50%; background: var(--card-bg); display: flex; align-items: center; justify-content: center; border: 1px solid var(--border-color);">
+
+                            <div
+                                style="display: flex; gap: 16px; align-items: center; text-align: left; width: fit-content;">
+                                <div
+                                    style="width: 48px; height: 48px; border-radius: 50%; background: var(--card-bg); display: flex; align-items: center; justify-content: center; border: 1px solid var(--border-color);">
                                     <i class="ph ph-map-pin" style="font-size: 24px; color: var(--primary-color);"></i>
                                 </div>
                                 <div>
@@ -117,57 +200,21 @@
                             </div>
                         </div>
 
-                        <div style="margin-top: var(--space-6); padding-top: var(--space-4); border-top: 1px solid var(--border-color);">
+                        <div
+                            style="margin-top: var(--space-6); padding-top: var(--space-4); border-top: 1px solid var(--border-color); width: 100%; display: flex; flex-direction: column; align-items: center;">
                             <h4 class="mb-3">Connect Professionally</h4>
-                            <div style="display: flex; gap: 16px;">
-                                <a href="https://linkedin.com" class="action-btn" style="background: var(--card-bg); border: 1px solid var(--border-color);"><i class="ph ph-linkedin-logo" style="font-size: 20px;"></i></a>
-                                <a href="https://vimeo.com" class="action-btn" style="background: var(--card-bg); border: 1px solid var(--border-color);"><i class="ph ph-video" style="font-size: 20px;"></i></a>
-                                <a href="https://twitter.com" class="action-btn" style="background: var(--card-bg); border: 1px solid var(--border-color);"><i class="ph ph-x-logo" style="font-size: 20px;"></i></a>
+                            <div style="display: flex; gap: 16px; justify-content: center;">
+                                <a href="https://linkedin.com" class="social-btn" aria-label="LinkedIn"><i
+                                        class="ph ph-linkedin-logo" style="font-size: 20px;"></i></a>
+                                <a href="https://vimeo.com" class="social-btn" aria-label="Vimeo"><i class="ph ph-video"
+                                        style="font-size: 20px;"></i></a>
+                                <a href="https://twitter.com" class="social-btn" aria-label="Twitter"><i
+                                        class="ph ph-x-logo" style="font-size: 20px;"></i></a>
                             </div>
                         </div>
 
                         <!-- BOOKING_EMBED -->
                         <!-- If using Cal.com or Calendly, place the widget script here -->
-                    </div>
-                    
-                    <!-- Contact Form -->
-                    <div class="card animate-fade-up delay-1" style="text-align: left; align-items: stretch;">
-                        <h3 class="mb-4">Send a Message</h3>
-                        
-                        <div id="formSuccess" class="form-success">
-                            <i class="ph-fill ph-check-circle" style="margin-right: 8px;"></i> Got it! I'll be in touch within 24 hours.
-                        </div>
-
-                        <form id="contactForm" action="https://formspree.io/f/placeholder" method="POST" novalidate>
-                            <div class="form-group">
-                                <label for="name" class="form-label">Name <span style="color: var(--error-color);">*</span></label>
-                                <input type="text" id="name" name="name" class="form-control" placeholder="Jane Doe">
-                                <div class="error-message">Please enter your name.</div>
-                            </div>
-                            
-                            <div class="form-group">
-                                <label for="email" class="form-label">Email <span style="color: var(--error-color);">*</span></label>
-                                <input type="email" id="email" name="email" class="form-control" placeholder="jane@company.com">
-                                <div class="error-message">Please enter a valid email address.</div>
-                            </div>
-                            
-                            <div class="form-group">
-                                <label for="projectType" class="form-label">Project Type</label>
-                                <select id="projectType" name="projectType" class="form-control" style="appearance: none; background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%231B5E6B%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E'); background-repeat: no-repeat; background-position: right 16px center; background-size: 12px;">
-                                    <option value="SaaS">SaaS Explainer</option>
-                                    <option value="E-learning">E-learning Course</option>
-                                    <option value="Other">Other</option>
-                                </select>
-                            </div>
-                            
-                            <div class="form-group">
-                                <label for="message" class="form-label">Message <span style="color: var(--error-color);">*</span></label>
-                                <textarea id="message" name="message" class="form-control" rows="5" placeholder="Tell me about your product and what you're trying to achieve..."></textarea>
-                                <div class="error-message">Please provide some details about your project.</div>
-                            </div>
-                            
-                            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
-                        </form>
                     </div>
 
                 </div>
@@ -183,7 +230,8 @@
                     <a href="index.html" class="logo" style="margin-bottom: 16px;">
                         <img src="assets/images/logo.svg" alt="StoryMotion" height="60" style="display:block;">
                     </a>
-                    <p style="color: var(--text-muted); font-size: var(--size-caption);">Turning complex ideas into engaging stories through 2D and whiteboard animation.</p>
+                    <p style="color: var(--text-muted); font-size: var(--size-caption);">Turning complex ideas into
+                        engaging stories through 2D and whiteboard animation.</p>
                 </div>
                 <div class="footer-col">
                     <span class="footer-title">Explore</span>
@@ -220,4 +268,5 @@
     <!-- Scripts -->
     <script src="assets/js/main.js"></script>
 </body>
+
 </html>

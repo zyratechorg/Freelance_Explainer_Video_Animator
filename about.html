@@ -127,8 +127,15 @@
 
     <main>
         <!-- Page Header -->
-        <section class="section"
+        <section class="section page-header"
             style="padding-top: 160px; background-color: var(--card-bg); border-bottom: 1px solid var(--border-color);">
+            <div class="header-floaters" aria-hidden="true">
+                <span class="floater blob f1"></span>
+                <span class="floater ring f2"></span>
+                <span class="floater icon f3"><i class="ph ph-user-circle"></i></span>
+                <span class="floater blob f4"></span>
+                <span class="floater icon f5"><i class="ph ph-sparkle"></i></span>
+            </div>
             <div class="container text-center">
                 <h1 class="animate-fade-up">About Me</h1>
                 <p class="lead animate-fade-up delay-1" style="max-width: 600px; margin-inline: auto;">Get to know the
@@ -167,7 +174,7 @@
                                 <p class="text-muted">SaaS & EdTech Focus</p>
                             </div>
                             <div>
-                                <h3 style="color: var(--primary-color); margin-bottom: 4px;">2-Round</h3>
+                                <h3 style="color: var(--primary-color); margin-bottom: 4px;">3-time </h3>
                                 <p class="text-muted">Revision Policy</p>
                             </div>
                         </div>
@@ -184,7 +191,7 @@
             <div class="container" style="max-width: 800px;">
                 <h2 class="mb-6 reveal" style="text-align: center;">My Story</h2>
                 <div
-                    style="border-left: 3px solid var(--primary-color); padding-left: var(--space-4); display: flex; flex-direction: column; gap: var(--space-3);">
+                    style="border-inline-start: 3px solid var(--primary-color); padding-inline-start: var(--space-4); display: flex; flex-direction: column; gap: var(--space-3); text-align: start;">
                     <p class="reveal reveal-delay-1">I didn't start out as an animator. Four years ago, I was working as
                         a technical writer for a
                         fast-growing B2B software company. My job was to take pages of complex developer documentation
@@ -192,7 +199,8 @@
                     <p class="reveal reveal-delay-2">I quickly realized that while people read the docs, they
                         <em>understood</em> the diagrams. That
                         realization pushed me into the world of motion design. I wanted to build moving diagrams that
-                        didn't just explain how a feature worked, but why it mattered.</p>
+                        didn't just explain how a feature worked, but why it mattered.
+                    </p>
                     <p class="reveal reveal-delay-3">Today, I operate as an independent freelance animator. I
                         exclusively partner with SaaS companies
                         and E-learning platforms because that's where my technical background provides the most value. I
@@ -293,7 +301,7 @@
                         <p class="lead" style="color: #a7c4c2; margin-bottom: var(--space-5);">Let's discuss how motion
                             can
                             solve your communication challenges and drive growth.</p>
-                        <a href="mailto:alex@storymotion.com"
+                        <a href="mailto:alex@storymotion.com" class="email-link"
                             style="color: #ffffff; font-weight: 600; font-size: 1.25rem; text-decoration: underline; text-underline-offset: 4px;">alex@storymotion.com</a>
                     </div>
 
@@ -308,9 +316,8 @@
                                 style="background-color: #134546; border: 1px solid #1f5a5b; color: #ffffff; padding: 14px 16px; border-radius: var(--radius); font-size: var(--size-body); width: 100%;">
                             <textarea name="project" rows="4" placeholder="Tell me about your project..."
                                 style="background-color: #134546; border: 1px solid #1f5a5b; color: #ffffff; padding: 14px 16px; border-radius: var(--radius); font-size: var(--size-body); width: 100%; resize: vertical;"></textarea>
-                            <button type="submit" class="btn"
-                                style="background-color: #2dd4bf; color: #0a2e2f; font-weight: 600; border: none;">Send
-                                Request</button>
+                            <button type="submit" class="btn btn-primary"
+                                style="border: none;">Send Request</button>
                         </form>
                     </div>
                 </div>

@@ -131,7 +131,14 @@
     </div>
 
     <main>
-        <section class="section" style="padding-top: 160px; min-height: 100vh;">
+        <section class="section page-header" style="padding-top: 160px; min-height: 100vh;">
+            <div class="header-floaters" aria-hidden="true">
+                <span class="floater blob f1"></span>
+                <span class="floater ring f2"></span>
+                <span class="floater icon f3"><i class="ph ph-play-circle"></i></span>
+                <span class="floater blob f4"></span>
+                <span class="floater icon f5"><i class="ph ph-sparkle"></i></span>
+            </div>
             <div class="container">
                 <div class="section-header">
                     <h1 class="animate-fade-up">Selected Work</h1>
@@ -262,7 +269,158 @@
                 </div>
             </div>
         </section>
+        <!-- Before & After Section -->
+        <section class="section" style="background-color: var(--bg-color); border-top: 1px solid var(--border-color);">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Before & After</h2>
+                    <p class="lead">The transformation I bring to every project — from confusing to compelling.</p>
+                </div>
 
+                <div style="display: flex; flex-direction: column; gap: var(--space-8); text-align: center;">
+
+                    <!-- Pair 1 -->
+                    <div class="animate-fade-up">
+                        <p class="text-muted"
+                            style="font-size: var(--size-label); font-weight: var(--weight-label); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: var(--space-3); text-align: center;">
+                            DataFlow Analytics</p>
+                        <div class="before-after-grid">
+                            <div style="text-align: center;">
+                                <span class="availability-badge"
+                                    style="margin-bottom: 12px; display: inline-flex;">Before</span>
+                                <div class="cinematic-frame" style="padding: 8px;">
+                                    <img src="assets/images/before-dataflow.jpg" alt="Before — DataFlow"
+                                        style="width: 100%; height: 260px; object-fit: cover; border-radius: var(--radius); display: block;">
+                                </div>
+                            </div>
+                            <div style="display: flex; flex-direction: column; align-items: center; gap: 8px;">
+                                <i class="ph ph-arrow-right" style="font-size: 32px; color: var(--primary-color);"></i>
+                            </div>
+                            <div style="text-align: center;">
+                                <span class="availability-badge"
+                                    style="margin-bottom: 12px; display: inline-flex; background: var(--primary-color); color: #fff; border-color: var(--primary-color);">After</span>
+                                <div class="cinematic-frame" style="padding: 8px;">
+                                    <img src="assets/images/after-dataflow.jpg" alt="After — DataFlow"
+                                        style="width: 100%; height: 260px; object-fit: cover; border-radius: var(--radius); display: block;">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pair 2 -->
+                    <div class="animate-fade-up delay-1">
+                        <p class="text-muted"
+                            style="font-size: var(--size-label); font-weight: var(--weight-label); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: var(--space-3); text-align: center;">
+                            LearnSphere Portal</p>
+                        <div class="before-after-grid">
+                            <div style="text-align: center;">
+                                <span class="availability-badge"
+                                    style="margin-bottom: 12px; display: inline-flex;">Before</span>
+                                <div class="cinematic-frame" style="padding: 8px;">
+                                    <img src="assets/images/before-learnsphere.jpg" alt="Before — LearnSphere"
+                                        style="width: 100%; height: 260px; object-fit: cover; border-radius: var(--radius); display: block;">
+                                </div>
+                            </div>
+                            <div style="display: flex; flex-direction: column; align-items: center; gap: 8px;">
+                                <i class="ph ph-arrow-right" style="font-size: 32px; color: var(--primary-color);"></i>
+                            </div>
+                            <div style="text-align: center;">
+                                <span class="availability-badge"
+                                    style="margin-bottom: 12px; display: inline-flex; background: var(--primary-color); color: #fff; border-color: var(--primary-color);">After</span>
+                                <div class="cinematic-frame" style="padding: 8px;">
+                                    <img src="assets/images/after-learnsphere.jpg" alt="After — LearnSphere"
+                                        style="width: 100%; height: 260px; object-fit: cover; border-radius: var(--radius); display: block;">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pair 3 -->
+                    <div class="animate-fade-up delay-2">
+                        <p class="text-muted"
+                            style="font-size: var(--size-label); font-weight: var(--weight-label); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: var(--space-3); text-align: center;">
+                            PayGuard Security</p>
+                        <div class="before-after-grid">
+                            <div style="text-align: center;">
+                                <span class="availability-badge"
+                                    style="margin-bottom: 12px; display: inline-flex;">Before</span>
+                                <div class="cinematic-frame" style="padding: 8px;">
+                                    <img src="assets/images/before-payguard.jpg" alt="Before — PayGuard"
+                                        style="width: 100%; height: 260px; object-fit: cover; border-radius: var(--radius); display: block;">
+                                </div>
+                            </div>
+                            <div style="display: flex; flex-direction: column; align-items: center; gap: 8px;">
+                                <i class="ph ph-arrow-right" style="font-size: 32px; color: var(--primary-color);"></i>
+                            </div>
+                            <div style="text-align: center;">
+                                <span class="availability-badge"
+                                    style="margin-bottom: 12px; display: inline-flex; background: var(--primary-color); color: #fff; border-color: var(--primary-color);">After</span>
+                                <div class="cinematic-frame" style="padding: 8px;">
+                                    <img src="assets/images/after-payguard.jpg" alt="After — PayGuard"
+                                        style="width: 100%; height: 260px; object-fit: cover; border-radius: var(--radius); display: block;">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- Client Logos Strip -->
+        <section class="section"
+            style="background-color: var(--card-bg); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); padding: var(--space-6) 0;">
+            <div class="container">
+                <p class="text-center text-muted animate-fade-up"
+                    style="font-size: var(--size-label); font-weight: var(--weight-label); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: var(--space-6);">
+                    Brands I've worked with</p>
+                <div class="brands-grid animate-fade-up delay-1">
+
+                    <div style="display: flex; align-items: center; justify-content: center; padding: var(--space-3); border: 1px solid var(--border-color); border-radius: var(--radius); opacity: 0.5; transition: var(--transition); cursor: default;"
+                        onmouseover="this.style.opacity='1'; this.style.borderColor='var(--primary-color)';"
+                        onmouseout="this.style.opacity='0.5'; this.style.borderColor='var(--border-color)';">
+                        <span
+                            style="font-family: var(--font-heading); font-weight: 580; font-size: var(--size-label); color: var(--text-color); white-space: nowrap;">CloudSync</span>
+                    </div>
+
+                    <div style="display: flex; align-items: center; justify-content: center; padding: var(--space-3); border: 1px solid var(--border-color); border-radius: var(--radius); opacity: 0.5; transition: var(--transition); cursor: default;"
+                        onmouseover="this.style.opacity='1'; this.style.borderColor='var(--primary-color)';"
+                        onmouseout="this.style.opacity='0.5'; this.style.borderColor='var(--border-color)';">
+                        <span
+                            style="font-family: var(--font-heading); font-weight: 580; font-size: var(--size-label); color: var(--text-color); white-space: nowrap;">DataFlow</span>
+                    </div>
+
+                    <div style="display: flex; align-items: center; justify-content: center; padding: var(--space-3); border: 1px solid var(--border-color); border-radius: var(--radius); opacity: 0.5; transition: var(--transition); cursor: default;"
+                        onmouseover="this.style.opacity='1'; this.style.borderColor='var(--primary-color)';"
+                        onmouseout="this.style.opacity='0.5'; this.style.borderColor='var(--border-color)';">
+                        <span
+                            style="font-family: var(--font-heading); font-weight: 580; font-size: var(--size-label); color: var(--text-color); white-space: nowrap;">LearnSphere</span>
+                    </div>
+
+                    <div style="display: flex; align-items: center; justify-content: center; padding: var(--space-3); border: 1px solid var(--border-color); border-radius: var(--radius); opacity: 0.5; transition: var(--transition); cursor: default;"
+                        onmouseover="this.style.opacity='1'; this.style.borderColor='var(--primary-color)';"
+                        onmouseout="this.style.opacity='0.5'; this.style.borderColor='var(--border-color)';">
+                        <span
+                            style="font-family: var(--font-heading); font-weight: 580; font-size: var(--size-label); color: var(--text-color); white-space: nowrap;">PayGuard</span>
+                    </div>
+
+                    <div style="display: flex; align-items: center; justify-content: center; padding: var(--space-3); border: 1px solid var(--border-color); border-radius: var(--radius); opacity: 0.5; transition: var(--transition); cursor: default;"
+                        onmouseover="this.style.opacity='1'; this.style.borderColor='var(--primary-color)';"
+                        onmouseout="this.style.opacity='0.5'; this.style.borderColor='var(--border-color)';">
+                        <span
+                            style="font-family: var(--font-heading); font-weight: 580; font-size: var(--size-label); color: var(--text-color); white-space: nowrap;">EduTech
+                            Pro</span>
+                    </div>
+
+                    <div style="display: flex; align-items: center; justify-content: center; padding: var(--space-3); border: 1px solid var(--border-color); border-radius: var(--radius); opacity: 0.5; transition: var(--transition); cursor: default;"
+                        onmouseover="this.style.opacity='1'; this.style.borderColor='var(--primary-color)';"
+                        onmouseout="this.style.opacity='0.5'; this.style.borderColor='var(--border-color)';">
+                        <span
+                            style="font-family: var(--font-heading); font-weight: 580; font-size: var(--size-label); color: var(--text-color); white-space: nowrap;">StackBase</span>
+                    </div>
+
+                </div>
+            </div>
+        </section>
         <!-- Enquiry Section -->
         <section class="section" style="background-color: var(--card-bg); border-top: 1px solid var(--border-color);">
             <div class="container">
