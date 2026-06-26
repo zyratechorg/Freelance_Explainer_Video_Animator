@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Work | StoryMotion</title>
+    <meta name="description" content="View my portfolio of 2D and whiteboard explainer videos for SaaS and E-learning.">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/rtl.css">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <style>
+        .filter-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 16px;
+            margin-bottom: var(--space-6);
+        }
+        .filter-btn {
+            background: transparent;
+            border: 1px solid var(--border-color);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-family: var(--font-body);
+            font-weight: var(--weight-label);
+            color: var(--text-color);
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .filter-btn:hover, .filter-btn.active {
+            background: var(--primary-color);
+            color: #fff;
+            border-color: var(--primary-color);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.svg" alt="StoryMotion" height="60" style="display:block;">
+            </a>
+            
+            <nav class="desktop-only">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="home2.html" class="nav-link">Home 2</a></li>
+                    <li><a href="work.html" class="nav-link active">Work</a></li>
+                    <li><a href="process.html" class="nav-link">Process</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="blog.html" class="nav-link">Blog</a></li>
+                </ul>
+            </nav>
+            
+            <div class="nav-actions">
+                <div class="desktop-only" style="display: flex; gap: 8px; align-items: center;">
+                    <button class="action-btn theme-toggle" aria-label="Toggle Dark Mode">
+                        <i class="ph ph-moon"></i>
+                    </button>
+                    <button class="action-btn rtl-toggle" aria-label="Toggle RTL">
+                        <i class="ph ph-arrows-left-right"></i>
+                    </button>
+                    <a href="contact.html" class="btn btn-primary">Reach Me</a>
+                </div>
+                
+                <button class="hamburger" aria-label="Open Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Drawer -->
+    <div class="drawer-overlay"></div>
+    <div class="drawer">
+        <button class="action-btn drawer-close" aria-label="Close Menu">
+            <i class="ph ph-x"></i>
+        </button>
+        <ul class="drawer-nav">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="home2.html" class="nav-link">Home 2</a></li>
+            <li><a href="work.html" class="nav-link active">Work</a></li>
+            <li><a href="process.html" class="nav-link">Process</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="blog.html" class="nav-link">Blog</a></li>
+            <li><a href="contact.html" class="nav-link" style="color: var(--primary-color); font-weight: 500;">Reach Me</a></li>
+        </ul>
+        <div class="drawer-actions">
+            <button class="action-btn theme-toggle" aria-label="Toggle Dark Mode">
+                <i class="ph ph-moon"></i>
+            </button>
+            <button class="action-btn rtl-toggle" aria-label="Toggle RTL">
+                <i class="ph ph-arrows-left-right"></i>
+            </button>
+        </div>
+    </div>
+
+    <main>
+        <section class="section" style="padding-top: 160px; min-height: 100vh;">
+            <div class="container">
+                <div class="section-header">
+                    <h1 class="animate-fade-up">Selected Work</h1>
+                    <p class="lead animate-fade-up delay-1">Here's a selection of projects I'm proud of.</p>
+                </div>
+
+                <!-- Filters -->
+                <div class="filter-tabs animate-fade-up delay-2">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="2d">2D Animation</button>
+                    <button class="filter-btn" data-filter="whiteboard">Whiteboard</button>
+                </div>
+
+                <!-- Grid -->
+                <div class="work-grid animate-fade-up delay-3" style="display: grid; grid-template-columns: 1fr; gap: var(--space-4);">
+                    
+                    <!-- Item 1 -->
+                    <div class="work-card cinematic-frame" data-category="2d" style="padding: var(--space-4);">
+                        <a href="#" class="work-card-trigger" style="display: grid; grid-template-columns: auto 1fr auto; gap: 24px; align-items: center;">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=200&q=80" alt="SaaS Dashboard" style="width: 240px; height: 160px; object-fit: cover; border-radius: var(--radius);">
+                            <div>
+                                <h3>DataFlow Analytics</h3>
+                                <div style="display: flex; gap: 8px; margin-top: 8px;">
+                                    <span class="availability-badge">SaaS</span>
+                                    <span class="availability-badge">2D Animation</span>
+                                </div>
+                            </div>
+                            <i class="ph ph-caret-down" style="font-size: 24px;"></i>
+                        </a>
+                        <div class="work-card-detail" style="max-height: 0; overflow: hidden; opacity: 0; transition: all 0.4s ease;">
+                            <div style="display: grid; grid-template-columns: 2fr 1fr; gap: var(--space-4); margin-top: var(--space-4); padding-top: var(--space-4); border-top: 1px solid var(--border-color);">
+                                <div class="video-wrapper">
+                                    <!-- VIDEO_EMBED_URL -->
+                                    <iframe src="https://www.youtube.com/embed/placeholder" title="DataFlow Analytics Video" loading="lazy"></iframe>
+                                </div>
+                                <div>
+                                    <h4 class="mb-2">Challenge</h4>
+                                    <p class="mb-4">DataFlow needed to explain their complex machine learning backend to non-technical marketing executives.</p>
+                                    <h4 class="mb-2">My Approach</h4>
+                                    <p>I crafted a metaphor-heavy 2D animation using simple geometric shapes to represent data flows, removing confusing UI elements.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="work-card cinematic-frame" data-category="whiteboard" style="padding: var(--space-4);">
+                        <a href="#" class="work-card-trigger" style="display: grid; grid-template-columns: auto 1fr auto; gap: 24px; align-items: center;">
+                            <img src="https://images.unsplash.com/photo-1503694978374-8a2fa686963a?auto=format&fit=crop&w=200&q=80" alt="E-learning setup" style="width: 240px; height: 160px; object-fit: cover; border-radius: var(--radius);">
+                            <div>
+                                <h3>LearnSphere Portal</h3>
+                                <div style="display: flex; gap: 8px; margin-top: 8px;">
+                                    <span class="availability-badge">E-learning</span>
+                                    <span class="availability-badge">Whiteboard</span>
+                                </div>
+                            </div>
+                            <i class="ph ph-caret-down" style="font-size: 24px;"></i>
+                        </a>
+                        <div class="work-card-detail" style="max-height: 0; overflow: hidden; opacity: 0; transition: all 0.4s ease;">
+                            <div style="display: grid; grid-template-columns: 2fr 1fr; gap: var(--space-4); margin-top: var(--space-4); padding-top: var(--space-4); border-top: 1px solid var(--border-color);">
+                                <div class="video-wrapper">
+                                    <!-- VIDEO_EMBED_URL -->
+                                    <iframe src="https://www.youtube.com/embed/placeholder" title="LearnSphere Video" loading="lazy"></iframe>
+                                </div>
+                                <div>
+                                    <h4 class="mb-2">Challenge</h4>
+                                    <p class="mb-4">Creating an engaging introductory video for a 10-part course on macroeconomics.</p>
+                                    <h4 class="mb-2">My Approach</h4>
+                                    <p>I utilized a high-speed whiteboard style to keep visual interest high while the instructor narrated fundamental concepts.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="work-card cinematic-frame" data-category="2d" style="padding: var(--space-4);">
+                        <a href="#" class="work-card-trigger" style="display: grid; grid-template-columns: auto 1fr auto; gap: 24px; align-items: center;">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=200&q=80" alt="FinTech App" style="width: 240px; height: 160px; object-fit: cover; border-radius: var(--radius);">
+                            <div>
+                                <h3>PayGuard Security</h3>
+                                <div style="display: flex; gap: 8px; margin-top: 8px;">
+                                    <span class="availability-badge">Startup</span>
+                                    <span class="availability-badge">2D Animation</span>
+                                </div>
+                            </div>
+                            <i class="ph ph-caret-down" style="font-size: 24px;"></i>
+                        </a>
+                        <div class="work-card-detail" style="max-height: 0; overflow: hidden; opacity: 0; transition: all 0.4s ease;">
+                            <div style="display: grid; grid-template-columns: 2fr 1fr; gap: var(--space-4); margin-top: var(--space-4); padding-top: var(--space-4); border-top: 1px solid var(--border-color);">
+                                <div class="video-wrapper">
+                                    <!-- VIDEO_EMBED_URL -->
+                                    <iframe src="https://www.youtube.com/embed/placeholder" title="PayGuard Video" loading="lazy"></iframe>
+                                </div>
+                                <div>
+                                    <h4 class="mb-2">Challenge</h4>
+                                    <p class="mb-4">PayGuard needed to reassure potential B2B clients about their new encryption method without sounding overly technical.</p>
+                                    <h4 class="mb-2">My Approach</h4>
+                                    <p>A sleek, dark-themed 2D animation sequence showing a visual fortress around data packets, paired with a confident voiceover.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Enquiry Section -->
+        <section class="section" style="background-color: var(--card-bg); border-top: 1px solid var(--border-color);">
+            <div class="container">
+                <div class="enquiry-grid">
+                    
+                    <!-- Form Copy -->
+                    <div class="animate-fade-up">
+                        <h2 class="mb-4">Start Your Project</h2>
+                        <p class="lead mb-6">Have an idea or a script ready? Fill out the details, and let's craft a video that converts.</p>
+                        
+                        <div style="display: flex; flex-direction: column; gap: var(--space-4);">
+                            <div style="display: flex; gap: 16px; align-items: center;">
+                                <div style="width: 48px; height: 48px; border-radius: 50%; background: var(--bg-color); display: flex; align-items: center; justify-content: center; border: 1px solid var(--border-color);">
+                                    <i class="ph ph-envelope-simple" style="font-size: 24px; color: var(--primary-color);"></i>
+                                </div>
+                                <div>
+                                    <strong style="display: block;">Quick Turnaround</strong>
+                                    <span style="color: var(--text-muted);">Get a response and initial quote within 24 hours.</span>
+                                </div>
+                            </div>
+                            
+                            <div style="display: flex; gap: 16px; align-items: center;">
+                                <div style="width: 48px; height: 48px; border-radius: 50%; background: var(--bg-color); display: flex; align-items: center; justify-content: center; border: 1px solid var(--border-color);">
+                                    <i class="ph ph-chat-circle" style="font-size: 24px; color: var(--primary-color);"></i>
+                                </div>
+                                <div>
+                                    <strong style="display: block;">Consultation</strong>
+                                    <span style="color: var(--text-muted);">Free strategy call to map out script and visual metaphors.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Enquiry Form Card -->
+                    <div class="card animate-fade-up delay-1" style="text-align: left; align-items: stretch; background-color: var(--bg-color); border: 1px solid var(--border-color); padding: var(--space-5);">
+                        <h3 class="mb-4">Enquire Now</h3>
+                        
+                        <div id="enquirySuccess" class="form-success" style="display: none; padding: 12px; background: var(--success-color); color: #fff; border-radius: var(--radius); margin-bottom: 16px; font-weight: 500;">
+                            <i class="ph-fill ph-check-circle" style="margin-right: 8px;"></i> Thank you! Your enquiry has been received.
+                        </div>
+
+                        <form id="enquiryForm" novalidate>
+                            <div class="form-group">
+                                <label for="enquiryName" class="form-label">Name <span style="color: var(--error-color);">*</span></label>
+                                <input type="text" id="enquiryName" name="name" class="form-control" placeholder="Jane Doe">
+                                <div class="error-message" style="display: none; color: var(--error-color); font-size: var(--size-caption); margin-top: 4px;">Please enter your name.</div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="enquiryEmail" class="form-label">Email <span style="color: var(--error-color);">*</span></label>
+                                <input type="email" id="enquiryEmail" name="email" class="form-control" placeholder="jane@company.com">
+                                <div class="error-message" style="display: none; color: var(--error-color); font-size: var(--size-caption); margin-top: 4px;">Please enter a valid email address.</div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="enquiryStyle" class="form-label">Desired Style</label>
+                                <select id="enquiryStyle" name="style" class="form-control" style="appearance: none; background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%231B5E6B%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E'); background-repeat: no-repeat; background-position: right 16px center; background-size: 12px;">
+                                    <option value="SaaS">SaaS Explainer (2D)</option>
+                                    <option value="Whiteboard">Whiteboard</option>
+                                    <option value="Other">Other / Custom</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="enquiryMessage" class="form-label">Message <span style="color: var(--error-color);">*</span></label>
+                                <textarea id="enquiryMessage" name="message" class="form-control" rows="4" placeholder="Tell me about your product and project timeline..."></textarea>
+                                <div class="error-message" style="display: none; color: var(--error-color); font-size: var(--size-caption); margin-top: 4px;">Please provide some details about your project.</div>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Enquiry</button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo" style="margin-bottom: 16px;">
+                        <img src="assets/images/logo.svg" alt="StoryMotion" height="60" style="display:block;">
+                    </a>
+                    <p style="color: var(--text-muted); font-size: var(--size-caption);">Turning complex ideas into engaging stories through 2D and whiteboard animation.</p>
+                </div>
+                <div class="footer-col">
+                    <span class="footer-title">Explore</span>
+                    <ul class="footer-links">
+                        <li><a href="work.html">Work</a></li>
+                        <li><a href="process.html">Process</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <span class="footer-title">Connect</span>
+                    <ul class="footer-links">
+                        <li><a href="https://linkedin.com">LinkedIn</a></li>
+                        <li><a href="https://vimeo.com">Vimeo</a></li>
+                        <li><a href="https://twitter.com">X (Twitter)</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <span class="footer-title">Status</span>
+                    <div style="margin-top: 8px;">
+                        <span class="availability-badge">
+                            <span class="status-dot available"></span> Open to new projects
+                        </span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                Crafted by Alex · StoryMotion © 2025
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const workCards = document.querySelectorAll('.work-card');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // Update active button
+                    filterBtns.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+
+                    const filter = btn.getAttribute('data-filter');
+
+                    workCards.forEach(card => {
+                        // Reset the card state when filtering
+                        const detail = card.querySelector('.work-card-detail');
+                        if(detail) {
+                            detail.style.maxHeight = null;
+                            detail.style.opacity = 0;
+                            detail.style.marginTop = 0;
+                        }
+
+                        if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                            card.style.display = 'block';
+                            setTimeout(() => card.style.opacity = '1', 50);
+                        } else {
+                            card.style.opacity = '0';
+                            setTimeout(() => card.style.display = 'none', 300);
+                        }
+                    });
+                });
+            });
+
+            // Enquiry Form Validation
+            const enquiryForm = document.getElementById('enquiryForm');
+            if (enquiryForm) {
+                enquiryForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    let isValid = true;
+
+                    const name = document.getElementById('enquiryName');
+                    const email = document.getElementById('enquiryEmail');
+                    const message = document.getElementById('enquiryMessage');
+
+                    const validateField = (field, condition) => {
+                        const error = field.nextElementSibling;
+                        if (!condition) {
+                            field.classList.add('error');
+                            if (error && error.classList.contains('error-message')) error.style.display = 'block';
+                            isValid = false;
+                        } else {
+                            field.classList.remove('error');
+                            if (error && error.classList.contains('error-message')) error.style.display = 'none';
+                        }
+                    };
+
+                    validateField(name, name.value.trim() !== '');
+                    validateField(email, /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value));
+                    validateField(message, message.value.trim() !== '');
+
+                    if (isValid) {
+                        const successMsg = document.getElementById('enquirySuccess');
+                        if (successMsg) successMsg.style.display = 'block';
+                        enquiryForm.reset();
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>

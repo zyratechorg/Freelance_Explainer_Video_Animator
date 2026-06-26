@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Page Not Found | StoryMotion</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <style>
+        .error-page {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background-color: var(--bg-color);
+        }
+        .glitch-frame {
+            position: relative;
+            display: inline-block;
+            padding: var(--space-4);
+            border: 2px dashed var(--border-color);
+            border-radius: var(--radius);
+            margin-bottom: var(--space-4);
+        }
+        .glitch-frame i {
+            font-size: 64px;
+            color: var(--text-muted);
+            animation: shake 2s infinite ease-in-out;
+        }
+        @keyframes shake {
+            0%, 100% { transform: translate(0, 0); }
+            10%, 30%, 50%, 70%, 90% { transform: translate(-2px, 0); }
+            20%, 40%, 60%, 80% { transform: translate(2px, 0); }
+        }
+    </style>
+</head>
+<body>
+
+    <main class="error-page">
+        <div class="container animate-fade-up">
+            <div class="glitch-frame">
+                <i class="ph ph-film-strip"></i>
+            </div>
+            <h1 style="font-size: clamp(4rem, 8vw, 8rem); color: var(--primary-color); margin-bottom: 16px;">404</h1>
+            <h2 class="mb-4">This frame is missing from the reel.</h2>
+            <p class="lead mb-6">The page you're looking for might have been removed, had its name changed, or is temporarily unavailable.</p>
+            <a href="index.html" class="btn btn-primary"><i class="ph ph-arrow-left"></i> Back to Home</a>
+        </div>
+    </main>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StoryMotion | Home 2 Layout</title>
+    <meta name="description"
+        content="I craft 2D and whiteboard explainer videos for SaaS and E-learning platforms. Turning complex ideas into engaging stories.">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/rtl.css">
+
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <style>
+        .typing-text {
+            color: var(--primary-color);
+            position: relative;
+        }
+
+        .typing-text::after {
+            content: '|';
+            position: absolute;
+            right: -8px;
+            animation: blink 0.7s infinite;
+        }
+
+        @keyframes blink {
+            50% {
+                opacity: 0;
+            }
+        }
+
+        .hero-split {
+            min-height: 100vh;
+            display: grid;
+            grid-template-columns: 1fr;
+            align-items: center;
+            padding-top: 100px;
+            gap: var(--space-4);
+        }
+
+        .hero-split>div:first-child {
+            order: 2;
+            text-align: center;
+            padding: var(--space-4) !important;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .hero-split p {
+            margin-inline: auto !important;
+        }
+
+        .hero-split>div:first-child div {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            width: 100%;
+        }
+
+        .hero-split .btn {
+            margin-inline-start: 0 !important;
+            min-width: 190px;
+        }
+
+        .hero-split>div:last-child {
+            order: 1;
+            width: 100%;
+            height: 50vh;
+            min-height: 350px;
+        }
+
+        .process-grid {
+            grid-template-columns: repeat(3, 1fr) !important;
+        }
+
+        .process-card {
+            transition: transform 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+
+        .process-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .process-card img {
+            transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+
+        .process-card:hover img {
+            transform: scale(1.06);
+        }
+
+        .process-card:hover .step-number {
+            background-color: var(--primary-color) !important;
+            color: #FFFFFF !important;
+            border-color: var(--primary-color) !important;
+            transform: scale(1.1) translateY(-2px);
+        }
+
+        .process-card:hover h4 {
+            color: var(--primary-color);
+        }
+
+        .work-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-4);
+        }
+
+        .styles-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: var(--space-4);
+        }
+
+        @media (max-width: 768px) {
+            .process-grid {
+                grid-template-columns: repeat(2, 1fr) !important;
+            }
+
+            .process-grid>div:last-child {
+                grid-column: 1 / span 2;
+                justify-self: center;
+                width: 100%;
+                max-width: 340px;
+            }
+
+            .styles-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .styles-grid>div:last-child {
+                grid-column: 1 / span 2;
+                justify-self: center;
+                width: 100%;
+                max-width: 340px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .process-grid {
+                grid-template-columns: 1fr !important;
+            }
+
+            .process-grid>div:last-child {
+                grid-column: auto;
+                width: auto;
+                max-width: none;
+            }
+
+            .work-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .styles-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .styles-grid>div:last-child {
+                grid-column: auto;
+                width: auto;
+                max-width: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.svg" alt="StoryMotion" height="60" style="display:block;">
+            </a>
+
+            <nav class="desktop-only">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="home2.html" class="nav-link active">Home 2</a></li>
+                    <li><a href="work.html" class="nav-link">Work</a></li>
+                    <li><a href="process.html" class="nav-link">Process</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="blog.html" class="nav-link">Blog</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <div class="desktop-only" style="display: flex; gap: 8px; align-items: center;">
+                    <button class="action-btn theme-toggle" aria-label="Toggle Dark Mode">
+                        <i class="ph ph-moon"></i>
+                    </button>
+                    <button class="action-btn rtl-toggle" aria-label="Toggle RTL">
+                        <i class="ph ph-arrows-left-right"></i>
+                    </button>
+                    <a href="contact.html" class="btn btn-primary">Reach Me</a>
+                </div>
+
+                <button class="hamburger" aria-label="Open Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Drawer -->
+    <div class="drawer-overlay"></div>
+    <div class="drawer">
+        <button class="action-btn drawer-close" aria-label="Close Menu">
+            <i class="ph ph-x"></i>
+        </button>
+        <ul class="drawer-nav">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="home2.html" class="nav-link active">Home 2</a></li>
+            <li><a href="work.html" class="nav-link">Work</a></li>
+            <li><a href="process.html" class="nav-link">Process</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="blog.html" class="nav-link">Blog</a></li>
+            <li><a href="contact.html" class="nav-link" style="color: var(--primary-color); font-weight: 500;">Reach
+                    Me</a></li>
+        </ul>
+        <div class="drawer-actions">
+            <button class="action-btn theme-toggle" aria-label="Toggle Dark Mode">
+                <i class="ph ph-moon"></i>
+            </button>
+            <button class="action-btn rtl-toggle" aria-label="Toggle RTL">
+                <i class="ph ph-arrows-left-right"></i>
+            </button>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Split Section -->
+        <section class="hero-split" style="position: relative; overflow: hidden;">
+            <div
+                style="padding: var(--space-6) var(--space-4) var(--space-6) var(--space-10); position: relative; z-index: 1;">
+                <h1 class="animate-slide-left">Explainer videos for <br><span class="typing-text"
+                        id="typewriter">SaaS</span></h1>
+                <p class="lead animate-slide-left delay-1" style="max-width: 500px;">I turn your complex features into a
+                    clear narrative that your audience instantly understands.</p>
+                <div style="margin-top: var(--space-4);" class="animate-slide-left delay-2">
+                    <a href="#work" class="btn btn-primary"><i class="ph ph-folder-open"></i> See Portfolio</a>
+                    <a href="process.html" class="btn btn-outline" style="margin-inline-start: 12px;">How I Work</a>
+                </div>
+            </div>
+            <div style="height: 100%; width: 100%; position: relative; background: var(--card-bg);"
+                class="animate-scale-up delay-1">
+                <img src="assets/images/hero-split-bg.jpg" alt="Animation Studio"
+                    style="width: 100%; height: 100%; object-fit: cover;">
+                <div
+                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.4); display: flex; align-items: center; justify-content: center;">
+                    <a href="#" class="btn animate-float"
+                        style="background: rgba(255,255,255,0.9); color: #000; padding: 16px 24px; font-size: 1.2rem; border-radius: 50px;">
+                        <i class="ph-fill ph-play" style="margin-right: 8px;"></i> Play Showreel
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Teaser -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Script to Screen</h2>
+                    <p class="lead">My proven process for delivering high-converting videos.</p>
+                </div>
+                <div class="process-grid" style="display: grid; gap: var(--space-4); text-align: center;">
+
+                    <div class="process-card">
+                        <div class="process-img-wrapper"
+                            style="overflow: hidden; border-radius: var(--radius); margin-bottom: var(--space-3); height: 240px;">
+                            <img src="assets/images/process-step-script.jpg" alt="Discovery & Script"
+                                style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="step-number"
+                            style="width: 64px; height: 64px; border-radius: 50%; background: var(--card-bg); border: 1px solid var(--border-color); display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; font-weight: bold; color: var(--primary-color); font-size: 24px; transition: all 0.3s ease;">
+                            1</div>
+                        <h4 class="mb-2" style="transition: color 0.3s ease;">Discovery & Script</h4>
+                        <p>We nail the messaging and I write the script.</p>
+                    </div>
+
+                    <div class="process-card">
+                        <div class="process-img-wrapper"
+                            style="overflow: hidden; border-radius: var(--radius); margin-bottom: var(--space-3); height: 240px;">
+                            <img src="assets/images/process-step-storyboard.jpg" alt="Storyboarding"
+                                style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="step-number"
+                            style="width: 64px; height: 64px; border-radius: 50%; background: var(--card-bg); border: 1px solid var(--border-color); display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; font-weight: bold; color: var(--primary-color); font-size: 24px; transition: all 0.3s ease;">
+                            2</div>
+                        <h4 class="mb-2" style="transition: color 0.3s ease;">Storyboarding</h4>
+                        <p>Visualizing every frame before animation starts.</p>
+                    </div>
+
+                    <div class="process-card">
+                        <div class="process-img-wrapper"
+                            style="overflow: hidden; border-radius: var(--radius); margin-bottom: var(--space-3); height: 240px;">
+                            <img src="assets/images/process-step-animation.jpg" alt="Animation & Delivery"
+                                style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="step-number"
+                            style="width: 64px; height: 64px; border-radius: 50%; background: var(--card-bg); border: 1px solid var(--border-color); display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; font-weight: bold; color: var(--primary-color); font-size: 24px; transition: all 0.3s ease;">
+                            3</div>
+                        <h4 class="mb-2" style="transition: color 0.3s ease;">Animation & Delivery</h4>
+                        <p>Adding motion, voiceover, and sound design.</p>
+                    </div>
+
+                </div>
+                <div class="text-center" style="margin-top: var(--space-6);">
+                    <a href="process.html" class="btn btn-outline">View Full Process</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Selected Work -->
+        <section class="section" id="work" style="background-color: var(--card-bg);">
+            <div class="container">
+                <div class="section-header">
+                    <h2> My Recent Work</h2>
+                </div>
+
+                <div class="work-grid">
+                    <div class="work-card cinematic-frame" style="padding: var(--space-4);">
+                        <a href="#" class="work-card-trigger" style="display: block; text-align: left;">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80"
+                                alt="FinTech App"
+                                style="width: 100%; height: 200px; object-fit: cover; border-radius: var(--radius); margin-bottom: 16px;">
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-1);">
+                                <h3 style="margin-bottom: 0;">FinTech Explainer</h3>
+                                <i class="ph ph-caret-down" style="font-size: 24px;"></i>
+                            </div>
+                            <div style="display: flex; gap: 8px; margin-top: 8px;">
+                                <span class="availability-badge">Finance</span>
+                                <span class="availability-badge">2D</span>
+                            </div>
+                        </a>
+                        <div class="work-card-detail"
+                            style="max-height: 0; overflow: hidden; opacity: 0; transition: all 0.4s ease;">
+                            <div
+                                style="margin-top: var(--space-4); padding-top: var(--space-4); border-top: 1px solid var(--border-color);">
+                                <div class="video-wrapper">
+                                    <iframe src="https://www.youtube.com/embed/placeholder" title="Video"
+                                        loading="lazy"></iframe>
+                                </div>
+                                <p class="mt-4">Translating complex financial algorithms into a simple, 60-second
+                                    narrative that increased signups by 24%.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="work-card cinematic-frame" style="padding: var(--space-4);">
+                        <a href="#" class="work-card-trigger" style="display: block; text-align: left;">
+                            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=80"
+                                alt="CRM Tool"
+                                style="width: 100%; height: 200px; object-fit: cover; border-radius: var(--radius); margin-bottom: 16px;">
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-1);">
+                                <h3 style="margin-bottom: 0;">CRM Onboarding</h3>
+                                <i class="ph ph-caret-down" style="font-size: 24px;"></i>
+                            </div>
+                            <div style="display: flex; gap: 8px; margin-top: 8px;">
+                                <span class="availability-badge">SaaS</span>
+                                <span class="availability-badge">Whiteboard</span>
+                            </div>
+                        </a>
+                        <div class="work-card-detail"
+                            style="max-height: 0; overflow: hidden; opacity: 0; transition: all 0.4s ease;">
+                            <div
+                                style="margin-top: var(--space-4); padding-top: var(--space-4); border-top: 1px solid var(--border-color);">
+                                <div class="video-wrapper">
+                                    <iframe src="https://www.youtube.com/embed/placeholder" title="Video"
+                                        loading="lazy"></iframe>
+                                </div>
+                                <p class="mt-4">A fast-paced whiteboard sequence used internally to train new sales
+                                    hires on the CRM platform.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Creative Styles Section -->
+        <section class="section" style="border-top: 1px solid var(--border-color); background-color: var(--bg-color);">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Animation Styles</h2>
+                    <p class="lead">From clean interface animations to hand-drawn sketches, tailored to your brand.</p>
+                </div>
+                <div class="styles-grid">
+                    
+                    <div class="cinematic-frame" style="padding: var(--space-4); display: flex; flex-direction: column; text-align: left; background: var(--card-bg);">
+                        <div style="overflow: hidden; border-radius: var(--radius); margin-bottom: 20px; height: 220px;">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80" alt="Tech & SaaS Style" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <h3>SaaS & Tech Interface</h3>
+                        <p class="text-muted" style="font-size: var(--size-label); margin-bottom: 0;">Sleek UI/UX motion designs showing features in action, dashboard walks, and integrations with premium transitions.</p>
+                    </div>
+
+                    <div class="cinematic-frame" style="padding: var(--space-4); display: flex; flex-direction: column; text-align: left; background: var(--card-bg);">
+                        <div style="overflow: hidden; border-radius: var(--radius); margin-bottom: 20px; height: 220px;">
+                            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80" alt="2D Motion Design" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <h3>2D Character Motion</h3>
+                        <p class="text-muted" style="font-size: var(--size-label); margin-bottom: 0;">Warm, character-driven storytelling animations designed to simplify abstract features and connect with users emotionally.</p>
+                    </div>
+
+                    <div class="cinematic-frame" style="padding: var(--space-4); display: flex; flex-direction: column; text-align: left; background: var(--card-bg);">
+                        <div style="overflow: hidden; border-radius: var(--radius); margin-bottom: 20px; height: 220px;">
+                            <img src="https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?auto=format&fit=crop&w=600&q=80" alt="Whiteboard Style" style="width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <h3>Organic Whiteboard</h3>
+                        <p class="text-muted" style="font-size: var(--size-label); margin-bottom: 0;">Classic, clean whiteboard illustrations drawn frame-by-frame, ideal for tutorials, education, and instructional content.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Behind the Craft Section -->
+        <section class="section" style="background-color: var(--card-bg); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+            <div class="container">
+                <div class="studio-grid">
+                    
+                    <div style="text-align: left;">
+                        <span class="availability-badge" style="margin-bottom: 16px; cursor: default;">Behind the Scenes</span>
+                        <h2>Behind the Craft</h2>
+                        <p class="lead mb-4">Every project starts from scratch. No templates. No shortcuts.</p>
+                        <p class="mb-4">From initial script outlines and custom vector assets to professional voiceover editing and precise keyframing in After Effects, everything is built to meet your specific marketing goals.</p>
+                        
+                        <div style="display: flex; gap: 24px; align-items: center; margin-top: 24px;">
+                            <div style="display: flex; align-items: center; gap: 8px;">
+                                <i class="ph ph-cpu" style="font-size: 24px; color: var(--primary-color);"></i>
+                                <strong style="font-size: var(--size-label);">Latest Tooling</strong>
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 8px;">
+                                <i class="ph ph-sparkles" style="font-size: 24px; color: var(--primary-color);"></i>
+                                <strong style="font-size: var(--size-label);">Custom Artwork</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cinematic-frame" style="padding: 16px;">
+                        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80" alt="Animator Studio Workspace" style="width: 100%; border-radius: var(--radius); display: block; object-fit: cover; height: 350px;">
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section" style="text-align: center;">
+            <div class="container">
+                <h2>Ready to start?</h2>
+                <p class="lead mb-6">Let's discuss your product and how animation can help.</p>
+                <a href="contact.html" class="btn btn-primary">Reach Me</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo" style="margin-bottom: 16px;">
+                        <img src="assets/images/logo.svg" alt="StoryMotion" height="60" style="display:block;">
+                    </a>
+                    <p style="color: var(--text-muted); font-size: var(--size-caption);">Turning complex ideas into
+                        engaging stories through 2D and whiteboard animation.</p>
+                </div>
+                <div class="footer-col">
+                    <span class="footer-title">Explore</span>
+                    <ul class="footer-links">
+                        <li><a href="work.html">Work</a></li>
+                        <li><a href="process.html">Process</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <span class="footer-title">Connect</span>
+                    <ul class="footer-links">
+                        <li><a href="https://linkedin.com">LinkedIn</a></li>
+                        <li><a href="https://vimeo.com">Vimeo</a></li>
+                        <li><a href="https://twitter.com">X (Twitter)</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <span class="footer-title">Status</span>
+                    <div style="margin-top: 8px;">
+                        <span class="availability-badge">
+                            <span class="status-dot available"></span> Open to new projects
+                        </span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                Crafted by Alex · StoryMotion © 2025
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Simple Typewriter logic
+        const words = ["SaaS", "EdTech", "Startups"];
+        let i = 0;
+        let timer;
+
+        function typeWriter() {
+            const el = document.getElementById('typewriter');
+            if (!el) return;
+
+            let word = words[i];
+            let j = 0;
+            let isDeleting = false;
+
+            function loop() {
+                if (!isDeleting && j <= word.length) {
+                    el.textContent = word.substring(0, j);
+                    j++;
+                    timer = setTimeout(loop, 150);
+                } else if (isDeleting && j >= 0) {
+                    el.textContent = word.substring(0, j);
+                    j--;
+                    timer = setTimeout(loop, 100);
+                } else {
+                    isDeleting = !isDeleting;
+                    if (!isDeleting) {
+                        i = (i + 1) % words.length;
+                        word = words[i];
+                    }
+                    timer = setTimeout(loop, isDeleting ? 2000 : 500);
+                }
+            }
+            loop();
+        }
+
+        document.addEventListener('DOMContentLoaded', typeWriter);
+    </script>
+</body>
+
+</html>

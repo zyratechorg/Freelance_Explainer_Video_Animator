@@ -1,1 +1,456 @@
-Freelance_Explainer_Video_Animator
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StoryMotion | Freelance Explainer Video Animation</title>
+    <meta name="description"
+        content="I craft 2D and whiteboard explainer videos for SaaS and E-learning platforms. Turning complex ideas into engaging stories.">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/rtl.css">
+
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "StoryMotion",
+      "jobTitle": "Freelance Explainer Video Animator",
+      "url": "https://storymotion.co"
+    }
+    </script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.svg" alt="StoryMotion" height="60" style="display:block;">
+            </a>
+
+            <nav class="desktop-only">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="home2.html" class="nav-link">Home 2</a></li>
+                    <li><a href="work.html" class="nav-link">Work</a></li>
+                    <li><a href="process.html" class="nav-link">Process</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="blog.html" class="nav-link">Blog</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <div class="desktop-only" style="display: flex; gap: 8px; align-items: center;">
+                    <button class="action-btn theme-toggle" aria-label="Toggle Dark Mode">
+                        <i class="ph ph-moon"></i>
+                    </button>
+                    <button class="action-btn rtl-toggle" aria-label="Toggle RTL">
+                        <i class="ph ph-arrows-left-right"></i>
+                    </button>
+                    <a href="contact.html" class="btn btn-primary">Reach Me</a>
+                </div>
+
+                <button class="hamburger" aria-label="Open Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Drawer -->
+    <div class="drawer-overlay"></div>
+    <div class="drawer">
+        <button class="action-btn drawer-close" aria-label="Close Menu">
+            <i class="ph ph-x"></i>
+        </button>
+        <ul class="drawer-nav">
+            <li><a href="index.html" class="nav-link active">Home</a></li>
+            <li><a href="home2.html" class="nav-link">Home 2</a></li>
+            <li><a href="work.html" class="nav-link">Work</a></li>
+            <li><a href="process.html" class="nav-link">Process</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="blog.html" class="nav-link">Blog</a></li>
+            <li><a href="contact.html" class="nav-link" style="color: var(--primary-color); font-weight: 500;">Reach
+                    Me</a></li>
+        </ul>
+        <div class="drawer-actions">
+            <button class="action-btn theme-toggle" aria-label="Toggle Dark Mode">
+                <i class="ph ph-moon"></i>
+            </button>
+            <button class="action-btn rtl-toggle" aria-label="Toggle RTL">
+                <i class="ph ph-arrows-left-right"></i>
+            </button>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="section hero"
+            style="padding-top: 160px; min-height: 90vh; display: flex; align-items: center; position: relative; overflow: hidden;">
+            <!-- Background Decoration -->
+            <div style="position: absolute; top: -10%; right: -5%; width: 40vw; height: 40vw; background: radial-gradient(circle, var(--primary-color) 0%, transparent 70%); opacity: 0.05; border-radius: 50%; filter: blur(40px);"
+                class="animate-float"></div>
+
+            <div class="container" style="position: relative; z-index: 1;">
+                <div class="hero-grid"
+                    style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-6); align-items: center;">
+                    <div>
+                        <h1 class="animate-slide-left">I turn complex ideas into <br>moving stories.</h1>
+                        <p class="lead animate-slide-left delay-1">I'm a freelance explainer video animator crafting 2D
+                            and whiteboard narratives for SaaS and E-learning platforms.</p>
+                        <div style="margin-top: var(--space-4);" class="animate-slide-left delay-2">
+                            <a href="#work" class="btn btn-primary"><i class="ph ph-play-circle"></i> Watch My Reel</a>
+                            <a href="contact.html" class="btn btn-outline" style="margin-inline-start: 12px;">Let's
+                                Talk</a>
+                        </div>
+                    </div>
+                    <div class="animate-slide-right delay-2">
+                        <div class="cinematic-frame animate-float" style="animation-delay: 0.5s;">
+                            <div class="video-wrapper">
+                                <!-- VIDEO_EMBED_URL -->
+                                <iframe
+                                    src="https://www.youtube.com/embed/placeholder?autoplay=1&mute=1&loop=1&playlist=placeholder"
+                                    title="Animation Reel" loading="lazy"></iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Services -->
+        <section class="section" style="background-color: var(--card-bg);">
+            <div class="container">
+                <div class="section-header animate-fade-up">
+                    <h2>What I Do</h2>
+                    <p class="lead">I handle the entire process from blank page to final render.</p>
+                </div>
+                <div class="services-grid"
+                    style="display: grid; gap: var(--space-4);">
+
+                    <div class="card animate-fade-up"
+                        style="padding: 0; overflow: hidden; align-items: flex-start; text-align: left;">
+                        <img src="assets/images/service-2d-animation.jpg" alt="2D Animation"
+                            style="width: 100%; height: 180px; object-fit: cover;">
+                        <div style="padding: var(--space-4);">
+                            <i class="ph ph-video-camera"
+                                style="font-size: 32px; color: var(--primary-color); margin-bottom: 12px;"></i>
+                            <h3 style="margin-bottom: 8px;">2D Animation</h3>
+                            <p class="text-muted">I bring your SaaS product to life with smooth, character-driven or
+                                UI-focused motion graphics that capture attention.</p>
+                        </div>
+                    </div>
+
+                    <div class="card animate-fade-up delay-1"
+                        style="padding: 0; overflow: hidden; align-items: flex-start; text-align: left;">
+                        <img src="assets/images/service-whiteboard.jpg" alt="Whiteboard Animation"
+                            style="width: 100%; height: 180px; object-fit: cover;">
+                        <div style="padding: var(--space-4);">
+                            <i class="ph ph-pencil-line"
+                                style="font-size: 32px; color: var(--primary-color); margin-bottom: 12px;"></i>
+                            <h3 style="margin-bottom: 8px;">Whiteboard</h3>
+                            <p class="text-muted">Perfect for educational content. I hand-draw engaging illustrations
+                                that break down complex topics step-by-step.</p>
+                        </div>
+                    </div>
+
+                    <div class="card animate-fade-up delay-2"
+                        style="padding: 0; overflow: hidden; align-items: flex-start; text-align: left;">
+                        <img src="assets/images/service-scriptwriting.jpg" alt="Script Writing"
+                            style="width: 100%; height: 180px; object-fit: cover;">
+                        <div style="padding: var(--space-4);">
+                            <i class="ph ph-file-text"
+                                style="font-size: 32px; color: var(--primary-color); margin-bottom: 12px;"></i>
+                            <h3 style="margin-bottom: 8px;">Script Writing</h3>
+                            <p class="text-muted">I write sharp, persuasive scripts tailored to your target audience,
+                                ensuring your core message hits home.</p>
+                        </div>
+                    </div>
+
+                    <div class="card animate-fade-up delay-3"
+                        style="padding: 0; overflow: hidden; align-items: flex-start; text-align: left;">
+                        <img src="assets/images/service-storyboarding.jpg" alt="Storyboarding"
+                            style="width: 100%; height: 180px; object-fit: cover;">
+                        <div style="padding: var(--space-4);">
+                            <i class="ph ph-film-strip"
+                                style="font-size: 32px; color: var(--primary-color); margin-bottom: 12px;"></i>
+                            <h3 style="margin-bottom: 8px;">Storyboarding</h3>
+                            <p class="text-muted">I sketch detailed visual blueprints so you can see exactly how the
+                                narrative flows before any animation begins.</p>
+                        </div>
+                    </div>
+
+                    <div class="card animate-fade-up delay-1"
+                        style="padding: 0; overflow: hidden; align-items: flex-start; text-align: left;">
+                        <img src="assets/images/service-voiceover.jpg" alt="Voiceover & Audio"
+                            style="width: 100%; height: 180px; object-fit: cover;">
+                        <div style="padding: var(--space-4);">
+                            <i class="ph ph-microphone"
+                                style="font-size: 32px; color: var(--primary-color); margin-bottom: 12px;"></i>
+                            <h3 style="margin-bottom: 8px;">Voiceover & Audio</h3>
+                            <p class="text-muted">I source professional voice talent and sync engaging sound effects and
+                                background music tracks to enhance the visual storytelling.</p>
+                        </div>
+                    </div>
+
+                    <div class="card animate-fade-up delay-2"
+                        style="padding: 0; overflow: hidden; align-items: flex-start; text-align: left;">
+                        <img src="assets/images/service-brand-design.jpg" alt="Brand Design"
+                            style="width: 100%; height: 180px; object-fit: cover;">
+                        <div style="padding: var(--space-4);">
+                            <i class="ph ph-palette"
+                                style="font-size: 32px; color: var(--primary-color); margin-bottom: 12px;"></i>
+                            <h3 style="margin-bottom: 8px;">Brand Design</h3>
+                            <p class="text-muted">I design custom color palettes, characters, and assets that align
+                                perfectly with your brand identity and style guidelines.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- Selected Work -->
+        <section class="section" id="work">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Selected Work</h2>
+                    <p class="lead">Here's a selection of projects I'm proud of.</p>
+                </div>
+
+                <div style="display: flex; flex-direction: column; gap: var(--space-4);">
+                    <!-- Case Study 1 -->
+                    <div class="work-card cinematic-frame" style="padding: var(--space-4);">
+                        <a href="#" class="work-card-trigger"
+                            style="display: grid; grid-template-columns: auto 1fr auto; gap: 24px; align-items: center;">
+                            <img src="assets/images/work-dataflow-analytics.jpg" alt="DataFlow Analytics"
+                                style="width: 240px; height: 160px; object-fit: cover; border-radius: var(--radius);">
+                            <div>
+                                <h3>DataFlow Analytics</h3>
+                                <div style="display: flex; gap: 8px; margin-top: 8px;">
+                                    <span class="availability-badge">SaaS</span>
+                                    <span class="availability-badge">2D Animation</span>
+                                </div>
+                            </div>
+                            <i class="ph ph-caret-down" style="font-size: 24px;"></i>
+                        </a>
+                        <div class="work-card-detail"
+                            style="max-height: 0; overflow: hidden; opacity: 0; transition: all 0.4s ease;">
+                            <div
+                                style="display: grid; grid-template-columns: 2fr 1fr; gap: var(--space-4); margin-top: var(--space-4); padding-top: var(--space-4); border-top: 1px solid var(--border-color);">
+                                <div class="video-wrapper">
+                                    <!-- VIDEO_EMBED_URL -->
+                                    <iframe src="https://www.youtube.com/embed/placeholder"
+                                        title="DataFlow Analytics Video" loading="lazy"></iframe>
+                                </div>
+                                <div>
+                                    <h4 class="mb-2">Challenge</h4>
+                                    <p class="mb-4">DataFlow needed to explain their complex machine learning backend to
+                                        non-technical marketing executives.</p>
+                                    <h4 class="mb-2">My Approach</h4>
+                                    <p>I crafted a metaphor-heavy 2D animation using simple geometric shapes to
+                                        represent data flows, removing confusing UI elements.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Case Study 2 -->
+                    <div class="work-card cinematic-frame" style="padding: var(--space-4);">
+                        <a href="#" class="work-card-trigger"
+                            style="display: grid; grid-template-columns: auto 1fr auto; gap: 24px; align-items: center;">
+                            <img src="assets/images/work-learnsphere-portal.jpg" alt="LearnSphere Portal"
+                                style="width: 240px; height: 160px; object-fit: cover; border-radius: var(--radius);">
+                            <div>
+                                <h3>LearnSphere Portal</h3>
+                                <div style="display: flex; gap: 8px; margin-top: 8px;">
+                                    <span class="availability-badge">E-learning</span>
+                                    <span class="availability-badge">Whiteboard</span>
+                                </div>
+                            </div>
+                            <i class="ph ph-caret-down" style="font-size: 24px;"></i>
+                        </a>
+                        <div class="work-card-detail"
+                            style="max-height: 0; overflow: hidden; opacity: 0; transition: all 0.4s ease;">
+                            <div
+                                style="display: grid; grid-template-columns: 2fr 1fr; gap: var(--space-4); margin-top: var(--space-4); padding-top: var(--space-4); border-top: 1px solid var(--border-color);">
+                                <div class="video-wrapper">
+                                    <!-- VIDEO_EMBED_URL -->
+                                    <iframe src="https://www.youtube.com/embed/placeholder" title="LearnSphere Video"
+                                        loading="lazy"></iframe>
+                                </div>
+                                <div>
+                                    <h4 class="mb-2">Challenge</h4>
+                                    <p class="mb-4">Creating an engaging introductory video for a 10-part course on
+                                        macroeconomics.</p>
+                                    <h4 class="mb-2">My Approach</h4>
+                                    <p>I utilized a high-speed whiteboard style to keep visual interest high while the
+                                        instructor narrated fundamental concepts.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-4">
+                    <a href="work.html" class="btn btn-outline">View All Case Studies</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Snapshot -->
+        <section class="section" style="background-color: var(--card-bg);">
+            <div class="container">
+                <div class="about-grid"
+                    style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-8); align-items: center;">
+                    <div class="cinematic-frame animate-slide-left" style="padding: 16px;">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80"
+                            alt="StoryMotion Animator"
+                            style="width: 100%; border-radius: var(--radius); display: block;">
+                    </div>
+                    <div class="animate-slide-right">
+                        <h2 class="mb-4">Hi, I'm Alex.</h2>
+                        <p class="lead mb-4">I'm an independent motion designer specializing in the SaaS and EdTech
+                            space.</p>
+                        <p class="mb-6">For the past 4 years, I've worked directly with product managers and founders to
+                            distill dense software features into clear, compelling narratives. You get the polish of an
+                            agency, with the direct communication of a solo professional.</p>
+
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
+                            <div class="animate-fade-up delay-1">
+                                <h3 style="color: var(--primary-color); margin-bottom: 4px;"><span class="stat-number"
+                                        data-target="40">0</span>+</h3>
+                                <p class="text-muted">Videos Delivered</p>
+                            </div>
+                            <div class="animate-fade-up delay-1">
+                                <h3 style="color: var(--primary-color); margin-bottom: 4px;"><span class="stat-number"
+                                        data-target="4">0</span> Years</h3>
+                                <p class="text-muted">Animating</p>
+                            </div>
+                            <div class="animate-fade-up delay-2">
+                                <h3 style="color: var(--primary-color); margin-bottom: 4px;"><span class="stat-number"
+                                        data-target="100">0</span>%</h3>
+                                <p class="text-muted">SaaS & EdTech</p>
+                            </div>
+                            <div class="animate-fade-up delay-2">
+                                <h3 style="color: var(--primary-color); margin-bottom: 4px;"><span class="stat-number"
+                                        data-target="2">0</span>-time</h3>
+                                <p class="text-muted">Revision Policy</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Here's what clients say</h2>
+                </div>
+                <div
+                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--space-4);">
+                    <div class="card animate-fade-up" style="align-items: center; text-align: center;">
+                        <i class="ph-fill ph-quotes"
+                            style="font-size: 32px; color: var(--primary-color); margin-bottom: 16px;"></i>
+                        <p class="mb-4">"Alex understood our product faster than any agency we've hired. The 2D
+                            animation perfectly captured our brand."</p>
+                        <div
+                            style="display: flex; align-items: center; gap: 16px; justify-content: center; width: 100%;">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=80"
+                                alt="Sarah J."
+                                style="width: 48px; height: 48px; border-radius: 50%; object-fit: cover;">
+                            <div style="text-align: left;">
+                                <strong>Sarah Jenkins</strong><br>
+                                <small>VP Marketing, CloudSync</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card animate-fade-up delay-1" style="align-items: center; text-align: center;">
+                        <i class="ph-fill ph-quotes"
+                            style="font-size: 32px; color: var(--primary-color); margin-bottom: 16px;"></i>
+                        <p class="mb-4">"Working directly with the animator made the process so smooth. The whiteboard
+                            videos for our courses are fantastic."</p>
+                        <div
+                            style="display: flex; align-items: center; gap: 16px; justify-content: center; width: 100%;">
+                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=100&q=80"
+                                alt="Mark T." style="width: 48px; height: 48px; border-radius: 50%; object-fit: cover;">
+                            <div style="text-align: left;">
+                                <strong>Mark Thomas</strong><br>
+                                <small>Founder, EduTech Pro</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section" style="background-color: var(--primary-color); color: #FFFFFF; text-align: center;">
+            <div class="container">
+                <h2 style="color: #FFFFFF;">Got a script in mind? Let's talk.</h2>
+                <p class="lead mb-6" style="color: var(--secondary-color);">I'm currently accepting new projects for Q3.
+                </p>
+                <a href="contact.html" class="btn btn-accent">Reach Me</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo" style="margin-bottom: 16px;">
+                        <img src="assets/images/logo.svg" alt="StoryMotion" height="60" style="display:block;">
+                    </a>
+                    <p style="color: var(--text-muted); font-size: var(--size-caption);">Turning complex ideas into
+                        engaging stories through 2D and whiteboard animation.</p>
+                </div>
+                <div class="footer-col">
+                    <span class="footer-title">Explore</span>
+                    <ul class="footer-links">
+                        <li><a href="work.html">Work</a></li>
+                        <li><a href="process.html">Process</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <span class="footer-title">Connect</span>
+                    <ul class="footer-links">
+                        <li><a href="https://linkedin.com">LinkedIn</a></li>
+                        <li><a href="https://vimeo.com">Vimeo</a></li>
+                        <li><a href="https://twitter.com">X (Twitter)</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <span class="footer-title">Status</span>
+                    <div style="margin-top: 8px;">
+                        <span class="availability-badge">
+                            <span class="status-dot available"></span> Open to new projects
+                        </span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                Crafted by Alex · StoryMotion © 2025
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,43 @@
+/* General RTL Layout Flips */
+[dir="rtl"] .nav-links {
+  padding-right: 0;
+}
+
+[dir="rtl"] .logo-frame::after {
+  left: auto;
+  right: -4px;
+}
+
+[dir="rtl"] .drawer {
+  right: auto;
+  left: 0;
+  transform: translateX(-100%);
+}
+
+[dir="rtl"] .drawer.open {
+  transform: translateX(0);
+}
+
+[dir="rtl"] .drawer-close {
+  right: auto;
+  left: var(--space-4);
+}
+
+[dir="rtl"] .form-group {
+  text-align: right;
+}
+
+[dir="rtl"] .btn i, [dir="rtl"] .btn svg {
+  margin-right: 0;
+  margin-left: 8px;
+}
+
+[dir="rtl"] .footer-grid, [dir="rtl"] .footer-col {
+  text-align: right;
+}
+
+@media (max-width: 768px) {
+  [dir="rtl"] .footer-grid {
+    text-align: center;
+  }
+}

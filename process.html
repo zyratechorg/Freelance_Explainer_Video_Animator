@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Process | StoryMotion</title>
+    <meta name="description"
+        content="From your idea to a finished video — here's exactly how my script-to-delivery workflow works.">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/rtl.css">
+
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <style>
+        .process-step {
+            display: grid;
+            grid-template-columns: auto 1fr;
+            gap: var(--space-4);
+            margin-bottom: var(--space-6);
+            position: relative;
+            transition: var(--transition);
+        }
+
+        .process-step img {
+            transition: var(--transition);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+
+        .process-step h3 {
+            transition: color 0.3s ease;
+        }
+
+        .process-step:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            top: 60px;
+            bottom: -32px;
+            left: 24px;
+            width: 2px;
+            background: var(--border-color);
+        }
+
+        [dir="rtl"] .process-step:not(:last-child)::after {
+            left: auto;
+            right: 24px;
+        }
+
+        .step-number {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: var(--primary-color);
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-heading);
+            font-size: var(--size-h4);
+            font-weight: var(--weight-h3);
+            z-index: 2;
+            transition: var(--transition);
+        }
+
+        /* Hover Effects */
+        .process-step:hover .step-number {
+            background-color: var(--accent-color);
+            color: #000;
+            transform: scale(1.1);
+        }
+
+        .process-step:hover h3 {
+            color: var(--primary-color);
+        }
+
+        .process-step:hover img {
+            transform: translateY(-4px) scale(1.015);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+        }
+
+        @media (max-width: 768px) {
+            .process-step:not(:last-child)::after {
+                display: none;
+            }
+
+            .process-step {
+                grid-template-columns: 1fr;
+                gap: var(--space-2);
+                text-align: center;
+            }
+
+            .step-number {
+                margin: 0 auto;
+            }
+        }
+
+        /* Table Styles */
+        .turnaround-grid > div {
+            text-align: center;
+        }
+
+        .turnaround-grid ul {
+            width: max-content;
+            margin-inline: auto;
+            max-width: 100%;
+        }
+
+        .turnaround-grid ul li {
+            justify-content: flex-start;
+        }
+
+        .turnaround-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: var(--space-4);
+            background: var(--card-bg);
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .turnaround-table th,
+        .turnaround-table td {
+            padding: 16px 24px;
+            text-align: center;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        [dir="rtl"] .turnaround-table th,
+        [dir="rtl"] .turnaround-table td {
+            text-align: center;
+        }
+
+        .turnaround-table th {
+            background-color: var(--primary-color);
+            color: #fff;
+            font-weight: var(--weight-btn);
+        }
+
+        /* FAQ Styles */
+        .faq-item {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius);
+            margin-bottom: 16px;
+            overflow: hidden;
+        }
+
+        .faq-question {
+            padding: 20px 24px;
+            font-weight: var(--weight-bold-inline);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: var(--size-lead);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+            background: var(--bg-color);
+        }
+
+        .faq-answer-content {
+            padding: 0 24px 24px;
+            color: var(--text-muted);
+        }
+
+        .faq-icon {
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+            color: var(--primary-color);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.svg" alt="StoryMotion" height="60" style="display:block;">
+            </a>
+
+            <nav class="desktop-only">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="home2.html" class="nav-link">Home 2</a></li>
+                    <li><a href="work.html" class="nav-link">Work</a></li>
+                    <li><a href="process.html" class="nav-link active">Process</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="blog.html" class="nav-link">Blog</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <div class="desktop-only" style="display: flex; gap: 8px; align-items: center;">
+                    <button class="action-btn theme-toggle" aria-label="Toggle Dark Mode">
+                        <i class="ph ph-moon"></i>
+                    </button>
+                    <button class="action-btn rtl-toggle" aria-label="Toggle RTL">
+                        <i class="ph ph-arrows-left-right"></i>
+                    </button>
+                    <a href="contact.html" class="btn btn-primary">Reach Me</a>
+                </div>
+
+                <button class="hamburger" aria-label="Open Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Drawer -->
+    <div class="drawer-overlay"></div>
+    <div class="drawer">
+        <button class="action-btn drawer-close" aria-label="Close Menu">
+            <i class="ph ph-x"></i>
+        </button>
+        <ul class="drawer-nav">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="home2.html" class="nav-link">Home 2</a></li>
+            <li><a href="work.html" class="nav-link">Work</a></li>
+            <li><a href="process.html" class="nav-link active">Process</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="blog.html" class="nav-link">Blog</a></li>
+            <li><a href="contact.html" class="nav-link" style="color: var(--primary-color); font-weight: 500;">Reach
+                    Me</a></li>
+        </ul>
+        <div class="drawer-actions">
+            <button class="action-btn theme-toggle" aria-label="Toggle Dark Mode">
+                <i class="ph ph-moon"></i>
+            </button>
+            <button class="action-btn rtl-toggle" aria-label="Toggle RTL">
+                <i class="ph ph-arrows-left-right"></i>
+            </button>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero -->
+        <section class="section" style="padding-top: 160px; background-color: var(--card-bg);">
+            <div class="container text-center">
+                <h1 class="animate-fade-up">Script-to-Delivery Workflow</h1>
+                <p class="lead animate-fade-up delay-1" style="max-width: 600px; margin-inline: auto;">From your idea to
+                    a finished video — here's exactly how I work.</p>
+            </div>
+        </section>
+
+        <!-- Process Steps -->
+        <section class="section">
+            <div class="container">
+                <div style="max-width: 800px; margin: 0 auto;">
+
+                    <div class="process-step animate-fade-up delay-2">
+                        <div class="step-number">1</div>
+                        <div>
+                            <h3 class="mb-2">Discovery Call</h3>
+                            <p class="mb-4">We kick off with a 30-minute call to understand your product, goals, target
+                                audience, and key message. I'll gather all the necessary assets and brand guidelines.
+                            </p>
+                            <img src="assets/images/process-step-1-discovery.jpg" alt="Discovery Call"
+                                style="width: 100%; border-radius: var(--radius); object-fit: cover; max-height: 280px;">
+
+                        </div>
+                    </div>
+
+                    <div class="process-step animate-fade-up delay-2">
+                        <div class="step-number">2</div>
+                        <div>
+                            <h3 class="mb-2">Script Writing</h3>
+                            <p class="mb-4">I draft a concise, persuasive script tailored to your audience. We review it
+                                together, and I refine it until you're completely satisfied and the pacing is perfect.
+                            </p>
+                            <img src="assets/images/process-step-2-script.jpg" alt="Script Writing"
+                                style="width: 100%; border-radius: var(--radius); object-fit: cover; max-height: 280px;">
+                        </div>
+                    </div>
+
+                    <div class="process-step animate-fade-up delay-2">
+                        <div class="step-number">3</div>
+                        <div>
+                            <h3 class="mb-2">Storyboarding</h3>
+                            <p class="mb-4">Before any animation begins, I create a visual blueprint. You'll see rough
+                                sketches of every scene paired with the script, ensuring we are perfectly aligned on the
+                                visual direction.</p>
+                            <img src="assets/images/process-step-3-storyboard.jpg" alt="Storyboarding"
+                                style="width: 100%; border-radius: var(--radius); object-fit: cover; max-height: 280px;">
+                        </div>
+                    </div>
+
+                    <div class="process-step animate-fade-up delay-2">
+                        <div class="step-number">4</div>
+                        <div>
+                            <h3 class="mb-2">Voiceover & Style Frame</h3>
+                            <p class="mb-4">We select the perfect voiceover artist (you supply or I coordinate). I also
+                                create one or two fully polished "style frames" so you can see the final color,
+                                character design, and texture.</p>
+                            <img src="assets/images/process-step-4-voiceover.jpg" alt="Voiceover Studio"
+                                style="width: 100%; border-radius: var(--radius); object-fit: cover; max-height: 280px;">
+                        </div>
+                    </div>
+
+                    <div class="process-step animate-fade-up delay-2">
+                        <div class="step-number">5</div>
+                        <div>
+                            <h3 class="mb-2">Animation</h3>
+                            <p class="mb-4">This is where the magic happens. I bring the storyboard to life, adding
+                                fluid 2D motion or whiteboard illustrations timed perfectly to the voiceover.</p>
+                            <img src="assets/images/process-step-5-animation.jpg" alt="Animation Process"
+                                style="width: 100%; border-radius: var(--radius); object-fit: cover; max-height: 280px;">
+                        </div>
+                    </div>
+
+                    <div class="process-step animate-fade-up delay-2">
+                        <div class="step-number">6</div>
+                        <div>
+                            <h3 class="mb-2">Review & Revisions</h3>
+                            <p class="mb-4">I send you the first draft of the full video. My standard process includes
+                                up to 2 rounds of minor revisions to ensure everything is perfect.</p>
+                            <img src="assets/images/process-step-6-review.jpg" alt="Reviewing Video"
+                                style="width: 100%; border-radius: var(--radius); object-fit: cover; max-height: 280px;">
+                        </div>
+                    </div>
+
+                    <div class="process-step animate-fade-up delay-2">
+                        <div class="step-number">7</div>
+                        <div>
+                            <h3 class="mb-2">Final Delivery & Sound Design</h3>
+                            <p class="mb-4">I add sound effects, mix the background music, and deliver the final
+                                high-resolution MP4 (along with source files if requested in the brief).</p>
+                            <img src="assets/images/process-step-7-delivery.jpg" alt="Final Delivery"
+                                style="width: 100%; border-radius: var(--radius); object-fit: cover; max-height: 280px;">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Turnaround Table & Checklist -->
+        <section class="section" style="background-color: var(--card-bg);">
+            <div class="container">
+                <div class="turnaround-grid">
+                    <div>
+                        <h2 class="mb-4">Typical Turnaround</h2>
+                        <p class="lead">Timelines vary depending on complexity and revision speed, but here is a
+                            realistic estimate.</p>
+                        <table class="turnaround-table">
+                            <thead>
+                                <tr>
+                                    <th>Video Length</th>
+                                    <th>Estimated Timeline</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>30 Seconds</td>
+                                    <td>2-3 Weeks</td>
+                                </tr>
+                                <tr>
+                                    <td>60 Seconds</td>
+                                    <td>3-4 Weeks</td>
+                                </tr>
+                                <tr>
+                                    <td>90 Seconds</td>
+                                    <td>4-5 Weeks</td>
+                                </tr>
+                                <tr>
+                                    <td>2+ Minutes</td>
+                                    <td>Custom Timeline</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div>
+                        <h2 class="mb-4">What You Get From Me</h2>
+                        <p class="lead mb-4">Every project includes standard deliverables to ensure your video is ready
+                            to deploy.</p>
+                        <ul style="list-style: none; display: flex; flex-direction: column; gap: 16px;">
+                            <li
+                                style="display: flex; align-items: center; gap: 12px; font-weight: var(--weight-bold-inline);">
+                                <i class="ph-fill ph-check-circle"
+                                    style="color: var(--success-color); font-size: 24px;"></i> Original Script & Concept
+                            </li>
+                            <li
+                                style="display: flex; align-items: center; gap: 12px; font-weight: var(--weight-bold-inline);">
+                                <i class="ph-fill ph-check-circle"
+                                    style="color: var(--success-color); font-size: 24px;"></i> Professional Voiceover
+                            </li>
+                            <li
+                                style="display: flex; align-items: center; gap: 12px; font-weight: var(--weight-bold-inline);">
+                                <i class="ph-fill ph-check-circle"
+                                    style="color: var(--success-color); font-size: 24px;"></i> Custom
+                                Illustrations/Storyboards
+                            </li>
+                            <li
+                                style="display: flex; align-items: center; gap: 12px; font-weight: var(--weight-bold-inline);">
+                                <i class="ph-fill ph-check-circle"
+                                    style="color: var(--success-color); font-size: 24px;"></i> Licensed Background Music
+                            </li>
+                            <li
+                                style="display: flex; align-items: center; gap: 12px; font-weight: var(--weight-bold-inline);">
+                                <i class="ph-fill ph-check-circle"
+                                    style="color: var(--success-color); font-size: 24px;"></i> 1080p or 4K MP4 File
+                            </li>
+                            <li
+                                style="display: flex; align-items: center; gap: 12px; font-weight: var(--weight-bold-inline);">
+                                <i class="ph-fill ph-check-circle"
+                                    style="color: var(--success-color); font-size: 24px;"></i> 2 Rounds of Revisions
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section">
+            <div class="container" style="max-width: 800px;">
+                <div class="section-header">
+                    <h2>Frequently Asked Questions</h2>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        How long does a 60-second video take?
+                        <i class="ph ph-caret-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            A standard 60-second video usually takes between 3 to 4 weeks. This includes the entire
+                            process from our initial discovery call, scriptwriting, and storyboarding, all the way to
+                            animation and final delivery. Timelines depend heavily on how quickly feedback is provided
+                            during the review stages.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Do you write the script?
+                        <i class="ph ph-caret-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Yes! I prefer to write the script myself. Because I am both the writer and the animator, I
+                            write scripts that translate perfectly into motion, avoiding dense jargon and focusing on
+                            visual storytelling. You will, of course, have full approval over the script before we
+                            proceed.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        What formats do you deliver in?
+                        <i class="ph ph-caret-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            Standard delivery is a high-quality 1080p MP4 file optimized for web and social media. If
+                            you require 4K, ProRes, or specific aspect ratios (like 1:1 or 9:16 for social media ads),
+                            please let me know during our discovery call so I can set up the project correctly from the
+                            start.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        How does payment work?
+                        <i class="ph ph-caret-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            I typically require a 50% deposit to secure your spot in my schedule and begin work, with
+                            the remaining 50% due upon final delivery of the video. Payments can be made via bank
+                            transfer or credit card via Stripe.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section" style="background-color: var(--primary-color); color: #FFFFFF; text-align: center;">
+            <div class="container">
+                <h2 style="color: #FFFFFF;">Ready to start?</h2>
+                <p class="lead mb-6" style="color: var(--secondary-color);">Tell me about your project and I'll get back
+                    to you within 24 hours.</p>
+                <a href="contact.html" class="btn" style="background-color: var(--accent-color); color: #000;">Reach
+                    Me</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo" style="margin-bottom: 16px;">
+                        <img src="assets/images/logo.svg" alt="StoryMotion" height="60" style="display:block;">
+                    </a>
+                    <p style="color: var(--text-muted); font-size: var(--size-caption);">Turning complex ideas into
+                        engaging stories through 2D and whiteboard animation.</p>
+                </div>
+                <div class="footer-col">
+                    <span class="footer-title">Explore</span>
+                    <ul class="footer-links">
+                        <li><a href="work.html">Work</a></li>
+                        <li><a href="process.html">Process</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <span class="footer-title">Connect</span>
+                    <ul class="footer-links">
+                        <li><a href="https://linkedin.com">LinkedIn</a></li>
+                        <li><a href="https://vimeo.com">Vimeo</a></li>
+                        <li><a href="https://twitter.com">X (Twitter)</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <span class="footer-title">Status</span>
+                    <div style="margin-top: 8px;">
+                        <span class="availability-badge">
+                            <span class="status-dot available"></span> Open to new projects
+                        </span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                Crafted by Alex · StoryMotion © 2025
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

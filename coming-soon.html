@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coming Soon | StoryMotion</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <style>
+        .coming-soon-page {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background-color: var(--bg-color);
+        }
+        .coming-soon-content {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: var(--space-4) 0;
+        }
+        .timer-grid {
+            display: flex;
+            justify-content: center;
+            gap: var(--space-4);
+            margin: var(--space-6) 0;
+        }
+        .timer-box {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius);
+            padding: var(--space-3);
+            min-width: 100px;
+        }
+        .timer-num {
+            font-family: var(--font-heading);
+            font-size: var(--size-h2);
+            font-weight: var(--weight-h2);
+            color: var(--primary-color);
+            line-height: 1;
+            margin-bottom: 4px;
+        }
+        .newsletter-form {
+            max-width: 400px;
+            margin: 0 auto;
+            display: flex;
+            gap: 8px;
+        }
+        @media (max-width: 480px) {
+            .timer-grid { gap: var(--space-2); }
+            .timer-box { min-width: 70px; padding: var(--space-2); }
+            .timer-num { font-size: var(--size-h3); }
+            .newsletter-form { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+    <main class="coming-soon-page">
+        <div class="container" style="padding-top: var(--space-4);">
+            <a href="index.html" class="logo">
+                <img src="assets/images/logo.svg" alt="StoryMotion" height="60" style="display:block;">
+            </a>
+        </div>
+        
+        <div class="coming-soon-content">
+            <div class="container animate-fade-up">
+                <h1 class="mb-4">I'm working on something new.</h1>
+                <p class="lead">A brand new course on bringing SaaS products to life through motion design is rendering. Stay tuned.</p>
+                
+                <div class="timer-grid" id="countdown">
+                    <div class="timer-box">
+                        <div class="timer-num" id="days">00</div>
+                        <small class="text-muted">Days</small>
+                    </div>
+                    <div class="timer-box">
+                        <div class="timer-num" id="hours">00</div>
+                        <small class="text-muted">Hours</small>
+                    </div>
+                    <div class="timer-box">
+                        <div class="timer-num" id="minutes">00</div>
+                        <small class="text-muted">Minutes</small>
+                    </div>
+                    <div class="timer-box">
+                        <div class="timer-num" id="seconds">00</div>
+                        <small class="text-muted">Seconds</small>
+                    </div>
+                </div>
+
+                <div style="margin-top: var(--space-6);">
+                    <p style="margin-bottom: 16px; font-weight: var(--weight-bold-inline);">Get notified when it drops</p>
+                    
+                    <!-- MAILCHIMP_EMBED -->
+                    <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Subscribed!');">
+                        <input type="email" class="form-control" placeholder="Your email address" required style="flex: 1;">
+                        <button type="submit" class="btn btn-primary">Notify Me</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Set launch date to 30 days from now
+            const launchDate = new Date();
+            launchDate.setDate(launchDate.getDate() + 30);
+
+            const updateTimer = () => {
+                const now = new Date().getTime();
+                const distance = launchDate - now;
+
+                if (distance < 0) return;
+
+                const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+                document.getElementById('days').innerText = days.toString().padStart(2, '0');
+                document.getElementById('hours').innerText = hours.toString().padStart(2, '0');
+                document.getElementById('minutes').innerText = minutes.toString().padStart(2, '0');
+                document.getElementById('seconds').innerText = seconds.toString().padStart(2, '0');
+            };
+
+            setInterval(updateTimer, 1000);
+            updateTimer();
+        });
+    </script>
+</body>
+</html>
