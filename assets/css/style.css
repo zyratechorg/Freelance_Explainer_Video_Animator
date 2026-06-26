@@ -926,3 +926,14 @@ small { font-size: var(--size-caption); font-weight: var(--weight-caption); }
   color: var(--accent-color) !important;
   transform: translateX(6px);
 }
+
+@media (max-width: 767px) {
+  .about-hero-grid {
+    grid-template-columns: 1fr !important;
+    gap: var(--space-5) !important;
+  }
+  .about-hero-grid > .cinematic-frame {
+    order: -1;
+  }
+}
+
