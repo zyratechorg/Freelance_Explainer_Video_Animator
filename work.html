@@ -38,6 +38,23 @@
             color: #fff;
             border-color: var(--primary-color);
         }
+
+        /* Work card hover lift */
+        .work-card {
+            transition: transform 0.35s cubic-bezier(0.25, 1, 0.5, 1), border-color 0.3s ease;
+        }
+        .work-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary-color);
+        }
+
+        /* Caret rotation on expand */
+        .work-card-trigger .ph-caret-down {
+            transition: transform 0.3s ease;
+        }
+        .work-card.active .ph-caret-down {
+            transform: rotate(180deg);
+        }
     </style>
 </head>
 <body>
@@ -121,10 +138,10 @@
                 </div>
 
                 <!-- Grid -->
-                <div class="work-grid animate-fade-up delay-3" style="display: grid; grid-template-columns: 1fr; gap: var(--space-4);">
-                    
+                <div class="work-grid" style="display: grid; grid-template-columns: 1fr; gap: var(--space-4);">
+
                     <!-- Item 1 -->
-                    <div class="work-card cinematic-frame" data-category="2d" style="padding: var(--space-4);">
+                    <div class="work-card cinematic-frame reveal reveal-delay-1" data-category="2d" style="padding: var(--space-4);">
                         <a href="#" class="work-card-trigger" style="display: grid; grid-template-columns: auto 1fr auto; gap: 24px; align-items: center;">
                             <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=200&q=80" alt="SaaS Dashboard" style="width: 240px; height: 160px; object-fit: cover; border-radius: var(--radius);">
                             <div>
@@ -153,7 +170,7 @@
                     </div>
 
                     <!-- Item 2 -->
-                    <div class="work-card cinematic-frame" data-category="whiteboard" style="padding: var(--space-4);">
+                    <div class="work-card cinematic-frame reveal reveal-delay-2" data-category="whiteboard" style="padding: var(--space-4);">
                         <a href="#" class="work-card-trigger" style="display: grid; grid-template-columns: auto 1fr auto; gap: 24px; align-items: center;">
                             <img src="https://images.unsplash.com/photo-1503694978374-8a2fa686963a?auto=format&fit=crop&w=200&q=80" alt="E-learning setup" style="width: 240px; height: 160px; object-fit: cover; border-radius: var(--radius);">
                             <div>
@@ -182,7 +199,7 @@
                     </div>
 
                     <!-- Item 3 -->
-                    <div class="work-card cinematic-frame" data-category="2d" style="padding: var(--space-4);">
+                    <div class="work-card cinematic-frame reveal reveal-delay-3" data-category="2d" style="padding: var(--space-4);">
                         <a href="#" class="work-card-trigger" style="display: grid; grid-template-columns: auto 1fr auto; gap: 24px; align-items: center;">
                             <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=200&q=80" alt="FinTech App" style="width: 240px; height: 160px; object-fit: cover; border-radius: var(--radius);">
                             <div>
@@ -220,12 +237,12 @@
                 <div class="enquiry-grid">
                     
                     <!-- Form Copy -->
-                    <div class="animate-fade-up">
+                    <div class="reveal-left">
                         <h2 class="mb-4">Start Your Project</h2>
                         <p class="lead mb-6">Have an idea or a script ready? Fill out the details, and let's craft a video that converts.</p>
-                        
+
                         <div style="display: flex; flex-direction: column; gap: var(--space-4);">
-                            <div style="display: flex; gap: 16px; align-items: center;">
+                            <div class="reveal reveal-delay-2" style="display: flex; gap: 16px; align-items: center;">
                                 <div style="width: 48px; height: 48px; border-radius: 50%; background: var(--bg-color); display: flex; align-items: center; justify-content: center; border: 1px solid var(--border-color);">
                                     <i class="ph ph-envelope-simple" style="font-size: 24px; color: var(--primary-color);"></i>
                                 </div>
@@ -235,7 +252,7 @@
                                 </div>
                             </div>
                             
-                            <div style="display: flex; gap: 16px; align-items: center;">
+                            <div class="reveal reveal-delay-3" style="display: flex; gap: 16px; align-items: center;">
                                 <div style="width: 48px; height: 48px; border-radius: 50%; background: var(--bg-color); display: flex; align-items: center; justify-content: center; border: 1px solid var(--border-color);">
                                     <i class="ph ph-chat-circle" style="font-size: 24px; color: var(--primary-color);"></i>
                                 </div>
@@ -248,7 +265,7 @@
                     </div>
                     
                     <!-- Enquiry Form Card -->
-                    <div class="card animate-fade-up delay-1" style="text-align: left; align-items: stretch; background-color: var(--bg-color); border: 1px solid var(--border-color); padding: var(--space-5);">
+                    <div class="card reveal-right" style="text-align: left; align-items: stretch; background-color: var(--bg-color); border: 1px solid var(--border-color); padding: var(--space-5);">
                         <h3 class="mb-4">Enquire Now</h3>
                         
                         <div id="enquirySuccess" class="form-success" style="display: none; padding: 12px; background: var(--success-color); color: #fff; border-radius: var(--radius); margin-bottom: 16px; font-weight: 500;">

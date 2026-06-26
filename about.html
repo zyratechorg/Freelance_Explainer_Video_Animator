@@ -1,31 +1,35 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
+
 <head>
     <meta charset="UTF-8">
     <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About | StoryMotion</title>
-    <meta name="description" content="I'm Alex, a freelance explainer video animator specializing in SaaS and E-learning platforms.">
-    
+    <meta name="description"
+        content="I'm Alex, a freelance explainer video animator specializing in SaaS and E-learning platforms.">
+
     <!-- CSS -->
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/rtl.css">
-    
+
     <!-- Phosphor Icons -->
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
-    
+
     <style>
         .tool-icon {
             font-size: 48px;
             color: var(--primary-color);
             margin-bottom: 16px;
         }
+
         .tool-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
             gap: var(--space-4);
             text-align: center;
         }
+
         .tool-card {
             background: var(--card-bg);
             border: 1px solid var(--border-color);
@@ -33,12 +37,28 @@
             border-radius: var(--radius);
             transition: var(--transition);
         }
+
         .tool-card:hover {
             border-color: var(--primary-color);
             transform: translateY(-4px);
         }
+
+        .discovery-form ::placeholder {
+            color: #7fa3a2;
+        }
+
+        .discovery-form button:hover {
+            opacity: 0.9;
+        }
+
+        @media (max-width: 768px) {
+            .ready-move-grid {
+                grid-template-columns: 1fr !important;
+            }
+        }
     </style>
 </head>
+
 <body>
 
     <!-- Header -->
@@ -47,7 +67,7 @@
             <a href="index.html" class="logo">
                 <img src="assets/images/logo.svg" alt="StoryMotion" height="60" style="display:block;">
             </a>
-            
+
             <nav class="desktop-only">
                 <ul class="nav-links">
                     <li><a href="index.html" class="nav-link">Home</a></li>
@@ -58,7 +78,7 @@
                     <li><a href="blog.html" class="nav-link">Blog</a></li>
                 </ul>
             </nav>
-            
+
             <div class="nav-actions">
                 <div class="desktop-only" style="display: flex; gap: 8px; align-items: center;">
                     <button class="action-btn theme-toggle" aria-label="Toggle Dark Mode">
@@ -69,7 +89,7 @@
                     </button>
                     <a href="contact.html" class="btn btn-primary">Reach Me</a>
                 </div>
-                
+
                 <button class="hamburger" aria-label="Open Menu">
                     <span></span>
                     <span></span>
@@ -92,7 +112,8 @@
             <li><a href="process.html" class="nav-link">Process</a></li>
             <li><a href="about.html" class="nav-link active">About</a></li>
             <li><a href="blog.html" class="nav-link">Blog</a></li>
-            <li><a href="contact.html" class="nav-link" style="color: var(--primary-color); font-weight: 500;">Reach Me</a></li>
+            <li><a href="contact.html" class="nav-link" style="color: var(--primary-color); font-weight: 500;">Reach
+                    Me</a></li>
         </ul>
         <div class="drawer-actions">
             <button class="action-btn theme-toggle" aria-label="Toggle Dark Mode">
@@ -106,57 +127,75 @@
 
     <main>
         <!-- Page Header -->
-        <section class="section" style="padding-top: 160px; background-color: var(--card-bg); border-bottom: 1px solid var(--border-color);">
+        <section class="section"
+            style="padding-top: 160px; background-color: var(--card-bg); border-bottom: 1px solid var(--border-color);">
             <div class="container text-center">
                 <h1 class="animate-fade-up">About Me</h1>
-                <p class="lead animate-fade-up delay-1" style="max-width: 600px; margin-inline: auto;">Get to know the face behind the screen and the philosophy of StoryMotion.</p>
+                <p class="lead animate-fade-up delay-1" style="max-width: 600px; margin-inline: auto;">Get to know the
+                    face behind the screen and the philosophy of StoryMotion.</p>
             </div>
         </section>
 
-        <!-- Hero Intro -->
-        <section class="section">
-            <div class="container">
-                <div class="about-hero-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-8); align-items: center;">
-                    <div class="animate-fade-up">
-                        <h2 class="mb-2">Hi, I'm Alex.</h2>
-                        <p class="lead mb-4" style="color: var(--primary-color);">Freelance Explainer Video Animator</p>
-                        <p class="lead mb-6">I help SaaS and EdTech companies translate dense logic into engaging motion.</p>
-                        
-                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
-                            <div>
-                                <h3 style="color: var(--primary-color); margin-bottom: 4px;">40+</h3>
-                                <p class="text-muted">Explainer Videos</p>
-                            </div>
-                            <div>
-                                <h3 style="color: var(--primary-color); margin-bottom: 4px;">4 Years</h3>
-                                <p class="text-muted">Motion Design</p>
-                            </div>
-                            <div>
-                                <h3 style="color: var(--primary-color); margin-bottom: 4px;">100%</h3>
-                                <p class="text-muted">SaaS & EdTech Focus</p>
-                            </div>
-                            <div>
-                                <h3 style="color: var(--primary-color); margin-bottom: 4px;">2-Round</h3>
-                                <p class="text-muted">Revision Policy</p>
-                            </div>
-                        </div>
+       <!-- Hero Intro -->
+<section class="section">
+    <div class="container">
+        <div class="about-hero-grid"
+            style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-8); align-items: center;">
+            <div class="reveal-left" style="text-align: center;">
+                <h2 class="mb-2">Hi, I'm Alex.</h2>
+                <p class="lead mb-4" style="color: var(--primary-color);">Freelance Explainer Video Animator</p>
+                <p class="lead mb-6">I help SaaS and EdTech companies translate dense logic into engaging motion.</p>
+
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
+                    <div>
+                        <h3 style="color: var(--primary-color); margin-bottom: 4px;">
+                            <span class="stat-number" data-target="40" data-suffix="+">40+</span>
+                        </h3>
+                        <p class="text-muted">Explainer Videos</p>
                     </div>
-                    <div class="cinematic-frame animate-fade-up delay-1" style="padding: 16px;">
-                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80" alt="Alex - Motion Designer" style="width: 100%; border-radius: var(--radius); display: block;">
+                    <div>
+                        <h3 style="color: var(--primary-color); margin-bottom: 4px;">
+                            <span class="stat-number" data-target="4" data-suffix="">4</span> Years
+                        </h3>
+                        <p class="text-muted">Motion Design</p>
+                    </div>
+                    <div>
+                        <h3 style="color: var(--primary-color); margin-bottom: 4px;">
+                            <span class="stat-number" data-target="100" data-suffix="%">100%</span>
+                        </h3>
+                        <p class="text-muted">SaaS & EdTech Focus</p>
+                    </div>
+                    <div>
+                        <h3 style="color: var(--primary-color); margin-bottom: 4px;">2-Round</h3>
+                        <p class="text-muted">Revision Policy</p>
                     </div>
                 </div>
             </div>
-        </section>
-
+            <div class="cinematic-frame reveal-right" style="padding: 16px;">
+                <img src="assets/images/about-hero-alex.jpg"
+                    alt="Alex - Motion Designer"
+                    class="animate-float"
+                    style="width: 100%; border-radius: var(--radius); display: block;">
+            </div>
+        </div>
+    </div>
+</section>
         <!-- The Story -->
         <section class="section" style="background-color: var(--card-bg);">
             <div class="container" style="max-width: 800px;">
-                <h2 class="mb-4 animate-fade-up">My Story</h2>
-                <div class="animate-fade-up delay-1">
-                    <p>I didn't start out as an animator. Four years ago, I was working as a technical writer for a fast-growing B2B software company. My job was to take pages of complex developer documentation and turn them into user-friendly articles.</p>
-                    <p>I quickly realized that while people read the docs, they *understood* the diagrams. That realization pushed me into the world of motion design. I wanted to build moving diagrams that didn't just explain how a feature worked, but why it mattered.</p>
-                    <p>Today, I operate as an independent freelance animator. I exclusively partner with SaaS companies and E-learning platforms because that's where my technical background provides the most value. I don't just make things move; I make things make sense.</p>
-                    <p>When you work with me, you don't get handed off to a junior project manager. You communicate directly with the person writing your script and drawing your frames.</p>
+                <h2 class="mb-6 reveal" style="text-align: center;">My Story</h2>
+                <div style="border-left: 3px solid var(--primary-color); padding-left: var(--space-4); display: flex; flex-direction: column; gap: var(--space-3);">
+                    <p class="reveal reveal-delay-1">I didn't start out as an animator. Four years ago, I was working as a technical writer for a
+                        fast-growing B2B software company. My job was to take pages of complex developer documentation
+                        and turn them into user-friendly articles.</p>
+                    <p class="reveal reveal-delay-2">I quickly realized that while people read the docs, they <em>understood</em> the diagrams. That
+                        realization pushed me into the world of motion design. I wanted to build moving diagrams that
+                        didn't just explain how a feature worked, but why it mattered.</p>
+                    <p class="reveal reveal-delay-3">Today, I operate as an independent freelance animator. I exclusively partner with SaaS companies
+                        and E-learning platforms because that's where my technical background provides the most value. I
+                        don't just make things move; I make things make sense.</p>
+                    <p class="reveal reveal-delay-4">When you work with me, you don't get handed off to a junior project manager. You communicate
+                        directly with the person writing your script and drawing your frames.</p>
                 </div>
             </div>
         </section>
@@ -164,28 +203,28 @@
         <!-- Skills & Tools -->
         <section class="section">
             <div class="container">
-                <div class="section-header">
+                <div class="section-header reveal">
                     <h2>My Toolkit</h2>
                     <p class="lead">The software stack I use to bring ideas to life.</p>
                 </div>
-                
+
                 <div class="tool-grid">
-                    <div class="tool-card animate-fade-up delay-1">
+                    <div class="tool-card reveal-scale reveal-delay-1">
                         <i class="ph ph-video-camera tool-icon"></i>
                         <h4>After Effects</h4>
                         <small class="text-muted">Motion & Comp</small>
                     </div>
-                    <div class="tool-card animate-fade-up delay-2">
+                    <div class="tool-card reveal-scale reveal-delay-2">
                         <i class="ph ph-bezier-curve tool-icon"></i>
                         <h4>Illustrator</h4>
                         <small class="text-muted">Vector Design</small>
                     </div>
-                    <div class="tool-card animate-fade-up delay-3">
+                    <div class="tool-card reveal-scale reveal-delay-3">
                         <i class="ph ph-pencil-simple tool-icon"></i>
                         <h4>Procreate</h4>
                         <small class="text-muted">Whiteboard Art</small>
                     </div>
-                    <div class="tool-card animate-fade-up delay-4">
+                    <div class="tool-card reveal-scale reveal-delay-4">
                         <i class="ph ph-waveform tool-icon"></i>
                         <h4>Audition</h4>
                         <small class="text-muted">Sound Design</small>
@@ -197,30 +236,34 @@
         <!-- Working Style -->
         <section class="section" style="background-color: var(--card-bg);">
             <div class="container" style="max-width: 800px;">
-                <h2 class="mb-6 text-center">How I Collaborate</h2>
-                
-                <div style="display: grid; gap: var(--space-4);">
-                    <div style="display: flex; gap: 24px; align-items: flex-start;">
-                        <i class="ph-fill ph-chats" style="font-size: 32px; color: var(--primary-color);"></i>
+                <h2 class="mb-6 text-center reveal">How I Collaborate</h2>
+
+                <div style="display: grid; gap: var(--space-2);">
+                    <div class="collab-item reveal-left reveal-delay-1" style="display: flex; gap: 24px; align-items: flex-start;">
+                        <i class="ph-fill ph-chats collab-icon" style="font-size: 32px; color: var(--primary-color);"></i>
                         <div>
                             <h4 class="mb-1">Direct Communication</h4>
-                            <p class="text-muted">No middlemen. Emails and feedback loops go straight to me. I aim to respond to all project communications within 24 hours.</p>
+                            <p class="text-muted">No middlemen. Emails and feedback loops go straight to me. I aim to
+                                respond to all project communications within 24 hours.</p>
                         </div>
                     </div>
-                    
-                    <div style="display: flex; gap: 24px; align-items: flex-start;">
-                        <i class="ph-fill ph-clock" style="font-size: 32px; color: var(--primary-color);"></i>
+
+                    <div class="collab-item reveal-left reveal-delay-2" style="display: flex; gap: 24px; align-items: flex-start;">
+                        <i class="ph-fill ph-clock collab-icon" style="font-size: 32px; color: var(--primary-color);"></i>
                         <div>
                             <h4 class="mb-1">Timezone & Availability</h4>
-                            <p class="text-muted">I am based in the EST timezone. While I work with clients globally, we'll schedule our key review calls during hours that overlap comfortably for both of us.</p>
+                            <p class="text-muted">I am based in the EST timezone. While I work with clients globally,
+                                we'll schedule our key review calls during hours that overlap comfortably for both of
+                                us.</p>
                         </div>
                     </div>
-                    
-                    <div style="display: flex; gap: 24px; align-items: flex-start;">
-                        <i class="ph-fill ph-file-text" style="font-size: 32px; color: var(--primary-color);"></i>
+
+                    <div class="collab-item reveal-left reveal-delay-3" style="display: flex; gap: 24px; align-items: flex-start;">
+                        <i class="ph-fill ph-file-text collab-icon" style="font-size: 32px; color: var(--primary-color);"></i>
                         <div>
                             <h4 class="mb-1">Transparent Feedback</h4>
-                            <p class="text-muted">I use Frame.io for video reviews. It allows you to leave comments directly on the specific frame, ensuring there is zero confusion about revisions.</p>
+                            <p class="text-muted">I use Frame.io for video reviews. It allows you to leave comments
+                                directly on the specific frame, ensuring there is zero confusion about revisions.</p>
                         </div>
                     </div>
                 </div>
@@ -228,11 +271,45 @@
         </section>
 
         <!-- CTA -->
-        <section class="section" style="text-align: center;">
+        <section class="section" style="text-align: center; position: relative; overflow: hidden;">
+            <div class="cta-glow"></div>
+            <div class="container" style="position: relative;">
+                <h2 class="reveal">Sound like a fit?</h2>
+                <p class="lead mb-6 reveal reveal-delay-1">Let's discuss your next project.</p>
+                <a href="contact.html" class="btn btn-primary reveal reveal-delay-2">Reach Me</a>
+            </div>
+        </section>
+        <!-- Ready to Move / Book a Call -->
+        <section class="section ready-move-section"
+            style="background-color: #0f3d3e; color: #ffffff;">
             <div class="container">
-                <h2>Sound like a fit?</h2>
-                <p class="lead mb-6">Let's discuss your next project.</p>
-                <a href="contact.html" class="btn btn-primary">Reach Me</a>
+                <div class="ready-move-grid"
+                    style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-8); align-items: center;">
+                    <div class="reveal-left">
+                        <h2 style="font-size: clamp(2.5rem, 5vw, 3.5rem); margin-bottom: var(--space-4); color: #ffffff;">
+                            Ready to move?</h2>
+                        <p class="lead" style="color: #a7c4c2; margin-bottom: var(--space-5);">Let's discuss how motion can
+                            solve your communication challenges and drive growth.</p>
+                        <a href="mailto:alex@storymotion.com"
+                            style="color: #ffffff; font-weight: 600; font-size: 1.25rem; text-decoration: underline; text-underline-offset: 4px;">alex@storymotion.com</a>
+                    </div>
+
+                    <div class="reveal-right"
+                        style="background-color: #0a2e2f; border-radius: var(--radius); padding: var(--space-6);">
+                        <h4 style="color: #ffffff; margin-bottom: var(--space-4);">Book a 15-min Discovery Call</h4>
+                        <form class="discovery-form" style="display: flex; flex-direction: column; gap: var(--space-3);">
+                            <input type="text" name="name" placeholder="Full Name" required
+                                style="background-color: #134546; border: 1px solid #1f5a5b; color: #ffffff; padding: 14px 16px; border-radius: var(--radius); font-size: var(--size-body); width: 100%;">
+                            <input type="email" name="email" placeholder="Work Email" required
+                                style="background-color: #134546; border: 1px solid #1f5a5b; color: #ffffff; padding: 14px 16px; border-radius: var(--radius); font-size: var(--size-body); width: 100%;">
+                            <textarea name="project" rows="4" placeholder="Tell me about your project..."
+                                style="background-color: #134546; border: 1px solid #1f5a5b; color: #ffffff; padding: 14px 16px; border-radius: var(--radius); font-size: var(--size-body); width: 100%; resize: vertical;"></textarea>
+                            <button type="submit" class="btn"
+                                style="background-color: #2dd4bf; color: #0a2e2f; font-weight: 600; border: none;">Send
+                                Request</button>
+                        </form>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
@@ -245,7 +322,8 @@
                     <a href="index.html" class="logo" style="margin-bottom: 16px;">
                         <img src="assets/images/logo.svg" alt="StoryMotion" height="60" style="display:block;">
                     </a>
-                    <p style="color: var(--text-muted); font-size: var(--size-caption);">Turning complex ideas into engaging stories through 2D and whiteboard animation.</p>
+                    <p style="color: var(--text-muted); font-size: var(--size-caption);">Turning complex ideas into
+                        engaging stories through 2D and whiteboard animation.</p>
                 </div>
                 <div class="footer-col">
                     <span class="footer-title">Explore</span>
@@ -282,4 +360,5 @@
     <!-- Scripts -->
     <script src="assets/js/main.js"></script>
 </body>
+
 </html>

@@ -176,24 +176,22 @@ document.addEventListener('DOMContentLoaded', () => {
     const stats = document.querySelectorAll('.stat-number');
     const animateCount = (el) => {
         const target = +el.getAttribute('data-target');
-        const duration = 1500; // 1.5 seconds count duration
-        let start = 0;
+        const suffix = el.dataset.suffix ?? '';
+        const duration = 1500;
         const startTime = performance.now();
 
         const updateCount = (currentTime) => {
             const elapsedTime = currentTime - startTime;
             const progress = Math.min(elapsedTime / duration, 1);
-            
-            // Ease out quad formula for smooth decelerating animation
             const easeProgress = progress * (2 - progress);
             const currentVal = Math.floor(easeProgress * target);
 
-            el.textContent = currentVal;
+            el.textContent = currentVal + suffix;
 
             if (progress < 1) {
                 requestAnimationFrame(updateCount);
             } else {
-                el.textContent = target;
+                el.textContent = target + suffix;
             }
         };
 
@@ -203,12 +201,25 @@ document.addEventListener('DOMContentLoaded', () => {
     const countObserver = new IntersectionObserver((entries, observer) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
-                // Short timeout to let the entrance fade transition start first
-                setTimeout(() => animateCount(entry.target), 200);
+                setTimeout(() => animateCount(entry.target), 300);
                 observer.unobserve(entry.target);
             }
         });
     }, { threshold: 0.2 });
 
     stats.forEach(stat => countObserver.observe(stat));
+
+    // 9. Scroll Reveal
+    const revealEls = document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale');
+    if (revealEls.length) {
+        const revealObserver = new IntersectionObserver((entries, obs) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    obs.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12 });
+        revealEls.forEach(el => revealObserver.observe(el));
+    }
 });
