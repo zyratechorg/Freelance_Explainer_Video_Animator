@@ -1,19 +1,20 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
+
 <head>
     <meta charset="UTF-8">
     <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Work | StoryMotion</title>
     <meta name="description" content="View my portfolio of 2D and whiteboard explainer videos for SaaS and E-learning.">
-    
+
     <!-- CSS -->
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/rtl.css">
-    
+
     <!-- Phosphor Icons -->
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
-    
+
     <style>
         .filter-tabs {
             display: flex;
@@ -22,6 +23,7 @@
             gap: 16px;
             margin-bottom: var(--space-6);
         }
+
         .filter-btn {
             background: transparent;
             border: 1px solid var(--border-color);
@@ -33,7 +35,9 @@
             cursor: pointer;
             transition: var(--transition);
         }
-        .filter-btn:hover, .filter-btn.active {
+
+        .filter-btn:hover,
+        .filter-btn.active {
             background: var(--primary-color);
             color: #fff;
             border-color: var(--primary-color);
@@ -43,6 +47,7 @@
         .work-card {
             transition: transform 0.35s cubic-bezier(0.25, 1, 0.5, 1), border-color 0.3s ease;
         }
+
         .work-card:hover {
             transform: translateY(-5px);
             border-color: var(--primary-color);
@@ -52,11 +57,13 @@
         .work-card-trigger .ph-caret-down {
             transition: transform 0.3s ease;
         }
+
         .work-card.active .ph-caret-down {
             transform: rotate(180deg);
         }
     </style>
 </head>
+
 <body>
 
     <!-- Header -->
@@ -65,7 +72,7 @@
             <a href="index.html" class="logo">
                 <img src="assets/images/logo.svg" alt="StoryMotion" height="60" style="display:block;">
             </a>
-            
+
             <nav class="desktop-only">
                 <ul class="nav-links">
                     <li><a href="index.html" class="nav-link">Home</a></li>
@@ -76,7 +83,7 @@
                     <li><a href="blog.html" class="nav-link">Blog</a></li>
                 </ul>
             </nav>
-            
+
             <div class="nav-actions">
                 <div class="desktop-only" style="display: flex; gap: 8px; align-items: center;">
                     <button class="action-btn theme-toggle" aria-label="Toggle Dark Mode">
@@ -87,7 +94,7 @@
                     </button>
                     <a href="contact.html" class="btn btn-primary">Reach Me</a>
                 </div>
-                
+
                 <button class="hamburger" aria-label="Open Menu">
                     <span></span>
                     <span></span>
@@ -110,7 +117,8 @@
             <li><a href="process.html" class="nav-link">Process</a></li>
             <li><a href="about.html" class="nav-link">About</a></li>
             <li><a href="blog.html" class="nav-link">Blog</a></li>
-            <li><a href="contact.html" class="nav-link" style="color: var(--primary-color); font-weight: 500;">Reach Me</a></li>
+            <li><a href="contact.html" class="nav-link" style="color: var(--primary-color); font-weight: 500;">Reach
+                    Me</a></li>
         </ul>
         <div class="drawer-actions">
             <button class="action-btn theme-toggle" aria-label="Toggle Dark Mode">
@@ -141,9 +149,12 @@
                 <div class="work-grid" style="display: grid; grid-template-columns: 1fr; gap: var(--space-4);">
 
                     <!-- Item 1 -->
-                    <div class="work-card cinematic-frame reveal reveal-delay-1" data-category="2d" style="padding: var(--space-4);">
-                        <a href="#" class="work-card-trigger" style="display: grid; grid-template-columns: auto 1fr auto; gap: 24px; align-items: center;">
-                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=200&q=80" alt="SaaS Dashboard" style="width: 240px; height: 160px; object-fit: cover; border-radius: var(--radius);">
+                    <div class="work-card cinematic-frame reveal reveal-delay-1" data-category="2d"
+                        style="padding: var(--space-4);">
+                        <a href="#" class="work-card-trigger"
+                            style="display: grid; grid-template-columns: auto 1fr auto; gap: 24px; align-items: center;">
+                            <img src="assets/images/work-dataflow-analytics1.jpg" alt="DataFlow Analytics"
+                                style="width: 240px; height: 160px; object-fit: cover; border-radius: var(--radius);">
                             <div>
                                 <h3>DataFlow Analytics</h3>
                                 <div style="display: flex; gap: 8px; margin-top: 8px;">
@@ -153,26 +164,34 @@
                             </div>
                             <i class="ph ph-caret-down" style="font-size: 24px;"></i>
                         </a>
-                        <div class="work-card-detail" style="max-height: 0; overflow: hidden; opacity: 0; transition: all 0.4s ease;">
-                            <div style="display: grid; grid-template-columns: 2fr 1fr; gap: var(--space-4); margin-top: var(--space-4); padding-top: var(--space-4); border-top: 1px solid var(--border-color);">
+                        <div class="work-card-detail"
+                            style="max-height: 0; overflow: hidden; opacity: 0; transition: all 0.4s ease;">
+                            <div
+                                style="display: grid; grid-template-columns: 2fr 1fr; gap: var(--space-4); margin-top: var(--space-4); padding-top: var(--space-4); border-top: 1px solid var(--border-color);">
                                 <div class="video-wrapper">
                                     <!-- VIDEO_EMBED_URL -->
-                                    <iframe src="https://www.youtube.com/embed/placeholder" title="DataFlow Analytics Video" loading="lazy"></iframe>
+                                    <iframe src="https://www.youtube.com/embed/placeholder"
+                                        title="DataFlow Analytics Video" loading="lazy"></iframe>
                                 </div>
                                 <div>
                                     <h4 class="mb-2">Challenge</h4>
-                                    <p class="mb-4">DataFlow needed to explain their complex machine learning backend to non-technical marketing executives.</p>
+                                    <p class="mb-4">DataFlow needed to explain their complex machine learning backend to
+                                        non-technical marketing executives.</p>
                                     <h4 class="mb-2">My Approach</h4>
-                                    <p>I crafted a metaphor-heavy 2D animation using simple geometric shapes to represent data flows, removing confusing UI elements.</p>
+                                    <p>I crafted a metaphor-heavy 2D animation using simple geometric shapes to
+                                        represent data flows, removing confusing UI elements.</p>
                                 </div>
                             </div>
                         </div>
                     </div>
 
                     <!-- Item 2 -->
-                    <div class="work-card cinematic-frame reveal reveal-delay-2" data-category="whiteboard" style="padding: var(--space-4);">
-                        <a href="#" class="work-card-trigger" style="display: grid; grid-template-columns: auto 1fr auto; gap: 24px; align-items: center;">
-                            <img src="https://images.unsplash.com/photo-1503694978374-8a2fa686963a?auto=format&fit=crop&w=200&q=80" alt="E-learning setup" style="width: 240px; height: 160px; object-fit: cover; border-radius: var(--radius);">
+                    <div class="work-card cinematic-frame reveal reveal-delay-2" data-category="whiteboard"
+                        style="padding: var(--space-4);">
+                        <a href="#" class="work-card-trigger"
+                            style="display: grid; grid-template-columns: auto 1fr auto; gap: 24px; align-items: center;">
+                            <img src="assets/images/work-learnsphere-portal1.jpg" alt="LearnSphere Portal"
+                                style="width: 240px; height: 160px; object-fit: cover; border-radius: var(--radius);">
                             <div>
                                 <h3>LearnSphere Portal</h3>
                                 <div style="display: flex; gap: 8px; margin-top: 8px;">
@@ -182,26 +201,34 @@
                             </div>
                             <i class="ph ph-caret-down" style="font-size: 24px;"></i>
                         </a>
-                        <div class="work-card-detail" style="max-height: 0; overflow: hidden; opacity: 0; transition: all 0.4s ease;">
-                            <div style="display: grid; grid-template-columns: 2fr 1fr; gap: var(--space-4); margin-top: var(--space-4); padding-top: var(--space-4); border-top: 1px solid var(--border-color);">
+                        <div class="work-card-detail"
+                            style="max-height: 0; overflow: hidden; opacity: 0; transition: all 0.4s ease;">
+                            <div
+                                style="display: grid; grid-template-columns: 2fr 1fr; gap: var(--space-4); margin-top: var(--space-4); padding-top: var(--space-4); border-top: 1px solid var(--border-color);">
                                 <div class="video-wrapper">
                                     <!-- VIDEO_EMBED_URL -->
-                                    <iframe src="https://www.youtube.com/embed/placeholder" title="LearnSphere Video" loading="lazy"></iframe>
+                                    <iframe src="https://www.youtube.com/embed/placeholder" title="LearnSphere Video"
+                                        loading="lazy"></iframe>
                                 </div>
                                 <div>
                                     <h4 class="mb-2">Challenge</h4>
-                                    <p class="mb-4">Creating an engaging introductory video for a 10-part course on macroeconomics.</p>
+                                    <p class="mb-4">Creating an engaging introductory video for a 10-part course on
+                                        macroeconomics.</p>
                                     <h4 class="mb-2">My Approach</h4>
-                                    <p>I utilized a high-speed whiteboard style to keep visual interest high while the instructor narrated fundamental concepts.</p>
+                                    <p>I utilized a high-speed whiteboard style to keep visual interest high while the
+                                        instructor narrated fundamental concepts.</p>
                                 </div>
                             </div>
                         </div>
                     </div>
 
                     <!-- Item 3 -->
-                    <div class="work-card cinematic-frame reveal reveal-delay-3" data-category="2d" style="padding: var(--space-4);">
-                        <a href="#" class="work-card-trigger" style="display: grid; grid-template-columns: auto 1fr auto; gap: 24px; align-items: center;">
-                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=200&q=80" alt="FinTech App" style="width: 240px; height: 160px; object-fit: cover; border-radius: var(--radius);">
+                    <div class="work-card cinematic-frame reveal reveal-delay-3" data-category="2d"
+                        style="padding: var(--space-4);">
+                        <a href="#" class="work-card-trigger"
+                            style="display: grid; grid-template-columns: auto 1fr auto; gap: 24px; align-items: center;">
+                            <img src="assets/images/work-payguard-security1.jpg" alt="PayGuard Security"
+                                style="width: 240px; height: 160px; object-fit: cover; border-radius: var(--radius);">
                             <div>
                                 <h3>PayGuard Security</h3>
                                 <div style="display: flex; gap: 8px; margin-top: 8px;">
@@ -211,23 +238,28 @@
                             </div>
                             <i class="ph ph-caret-down" style="font-size: 24px;"></i>
                         </a>
-                        <div class="work-card-detail" style="max-height: 0; overflow: hidden; opacity: 0; transition: all 0.4s ease;">
-                            <div style="display: grid; grid-template-columns: 2fr 1fr; gap: var(--space-4); margin-top: var(--space-4); padding-top: var(--space-4); border-top: 1px solid var(--border-color);">
+                        <div class="work-card-detail"
+                            style="max-height: 0; overflow: hidden; opacity: 0; transition: all 0.4s ease;">
+                            <div
+                                style="display: grid; grid-template-columns: 2fr 1fr; gap: var(--space-4); margin-top: var(--space-4); padding-top: var(--space-4); border-top: 1px solid var(--border-color);">
                                 <div class="video-wrapper">
                                     <!-- VIDEO_EMBED_URL -->
-                                    <iframe src="https://www.youtube.com/embed/placeholder" title="PayGuard Video" loading="lazy"></iframe>
+                                    <iframe src="https://www.youtube.com/embed/placeholder" title="PayGuard Video"
+                                        loading="lazy"></iframe>
                                 </div>
                                 <div>
                                     <h4 class="mb-2">Challenge</h4>
-                                    <p class="mb-4">PayGuard needed to reassure potential B2B clients about their new encryption method without sounding overly technical.</p>
+                                    <p class="mb-4">PayGuard needed to reassure potential B2B clients about their new
+                                        encryption method without sounding overly technical.</p>
                                     <h4 class="mb-2">My Approach</h4>
-                                    <p>A sleek, dark-themed 2D animation sequence showing a visual fortress around data packets, paired with a confident voiceover.</p>
+                                    <p>A sleek, dark-themed 2D animation sequence showing a visual fortress around data
+                                        packets, paired with a confident voiceover.</p>
                                 </div>
                             </div>
                         </div>
                     </div>
-                </div>
 
+                </div>
             </div>
         </section>
 
@@ -235,71 +267,94 @@
         <section class="section" style="background-color: var(--card-bg); border-top: 1px solid var(--border-color);">
             <div class="container">
                 <div class="enquiry-grid">
-                    
+
                     <!-- Form Copy -->
                     <div class="reveal-left">
                         <h2 class="mb-4">Start Your Project</h2>
-                        <p class="lead mb-6">Have an idea or a script ready? Fill out the details, and let's craft a video that converts.</p>
+                        <p class="lead mb-6">Have an idea or a script ready? Fill out the details, and let's craft a
+                            video that converts.</p>
 
                         <div style="display: flex; flex-direction: column; gap: var(--space-4);">
                             <div class="reveal reveal-delay-2" style="display: flex; gap: 16px; align-items: center;">
-                                <div style="width: 48px; height: 48px; border-radius: 50%; background: var(--bg-color); display: flex; align-items: center; justify-content: center; border: 1px solid var(--border-color);">
-                                    <i class="ph ph-envelope-simple" style="font-size: 24px; color: var(--primary-color);"></i>
+                                <div
+                                    style="width: 48px; height: 48px; border-radius: 50%; background: var(--bg-color); display: flex; align-items: center; justify-content: center; border: 1px solid var(--border-color);">
+                                    <i class="ph ph-envelope-simple"
+                                        style="font-size: 24px; color: var(--primary-color);"></i>
                                 </div>
                                 <div>
                                     <strong style="display: block;">Quick Turnaround</strong>
-                                    <span style="color: var(--text-muted);">Get a response and initial quote within 24 hours.</span>
+                                    <span style="color: var(--text-muted);">Get a response and initial quote within 24
+                                        hours.</span>
                                 </div>
                             </div>
-                            
+
                             <div class="reveal reveal-delay-3" style="display: flex; gap: 16px; align-items: center;">
-                                <div style="width: 48px; height: 48px; border-radius: 50%; background: var(--bg-color); display: flex; align-items: center; justify-content: center; border: 1px solid var(--border-color);">
-                                    <i class="ph ph-chat-circle" style="font-size: 24px; color: var(--primary-color);"></i>
+                                <div
+                                    style="width: 48px; height: 48px; border-radius: 50%; background: var(--bg-color); display: flex; align-items: center; justify-content: center; border: 1px solid var(--border-color);">
+                                    <i class="ph ph-chat-circle"
+                                        style="font-size: 24px; color: var(--primary-color);"></i>
                                 </div>
                                 <div>
                                     <strong style="display: block;">Consultation</strong>
-                                    <span style="color: var(--text-muted);">Free strategy call to map out script and visual metaphors.</span>
+                                    <span style="color: var(--text-muted);">Free strategy call to map out script and
+                                        visual metaphors.</span>
                                 </div>
                             </div>
                         </div>
                     </div>
-                    
+
                     <!-- Enquiry Form Card -->
-                    <div class="card reveal-right" style="text-align: left; align-items: stretch; background-color: var(--bg-color); border: 1px solid var(--border-color); padding: var(--space-5);">
+                    <div class="card reveal-right"
+                        style="text-align: left; align-items: stretch; background-color: var(--bg-color); border: 1px solid var(--border-color); padding: var(--space-5);">
                         <h3 class="mb-4">Enquire Now</h3>
-                        
-                        <div id="enquirySuccess" class="form-success" style="display: none; padding: 12px; background: var(--success-color); color: #fff; border-radius: var(--radius); margin-bottom: 16px; font-weight: 500;">
-                            <i class="ph-fill ph-check-circle" style="margin-right: 8px;"></i> Thank you! Your enquiry has been received.
+
+                        <div id="enquirySuccess" class="form-success"
+                            style="display: none; padding: 12px; background: var(--success-color); color: #fff; border-radius: var(--radius); margin-bottom: 16px; font-weight: 500;">
+                            <i class="ph-fill ph-check-circle" style="margin-right: 8px;"></i> Thank you! Your enquiry
+                            has been received.
                         </div>
 
                         <form id="enquiryForm" novalidate>
                             <div class="form-group">
-                                <label for="enquiryName" class="form-label">Name <span style="color: var(--error-color);">*</span></label>
-                                <input type="text" id="enquiryName" name="name" class="form-control" placeholder="Jane Doe">
-                                <div class="error-message" style="display: none; color: var(--error-color); font-size: var(--size-caption); margin-top: 4px;">Please enter your name.</div>
+                                <label for="enquiryName" class="form-label">Name <span
+                                        style="color: var(--error-color);">*</span></label>
+                                <input type="text" id="enquiryName" name="name" class="form-control"
+                                    placeholder="Jane Doe">
+                                <div class="error-message"
+                                    style="display: none; color: var(--error-color); font-size: var(--size-caption); margin-top: 4px;">
+                                    Please enter your name.</div>
                             </div>
-                            
+
                             <div class="form-group">
-                                <label for="enquiryEmail" class="form-label">Email <span style="color: var(--error-color);">*</span></label>
-                                <input type="email" id="enquiryEmail" name="email" class="form-control" placeholder="jane@company.com">
-                                <div class="error-message" style="display: none; color: var(--error-color); font-size: var(--size-caption); margin-top: 4px;">Please enter a valid email address.</div>
+                                <label for="enquiryEmail" class="form-label">Email <span
+                                        style="color: var(--error-color);">*</span></label>
+                                <input type="email" id="enquiryEmail" name="email" class="form-control"
+                                    placeholder="jane@company.com">
+                                <div class="error-message"
+                                    style="display: none; color: var(--error-color); font-size: var(--size-caption); margin-top: 4px;">
+                                    Please enter a valid email address.</div>
                             </div>
-                            
+
                             <div class="form-group">
                                 <label for="enquiryStyle" class="form-label">Desired Style</label>
-                                <select id="enquiryStyle" name="style" class="form-control" style="appearance: none; background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%231B5E6B%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E'); background-repeat: no-repeat; background-position: right 16px center; background-size: 12px;">
+                                <select id="enquiryStyle" name="style" class="form-control"
+                                    style="appearance: none; background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%231B5E6B%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E'); background-repeat: no-repeat; background-position: right 16px center; background-size: 12px;">
                                     <option value="SaaS">SaaS Explainer (2D)</option>
                                     <option value="Whiteboard">Whiteboard</option>
                                     <option value="Other">Other / Custom</option>
                                 </select>
                             </div>
-                            
+
                             <div class="form-group">
-                                <label for="enquiryMessage" class="form-label">Message <span style="color: var(--error-color);">*</span></label>
-                                <textarea id="enquiryMessage" name="message" class="form-control" rows="4" placeholder="Tell me about your product and project timeline..."></textarea>
-                                <div class="error-message" style="display: none; color: var(--error-color); font-size: var(--size-caption); margin-top: 4px;">Please provide some details about your project.</div>
+                                <label for="enquiryMessage" class="form-label">Message <span
+                                        style="color: var(--error-color);">*</span></label>
+                                <textarea id="enquiryMessage" name="message" class="form-control" rows="4"
+                                    placeholder="Tell me about your product and project timeline..."></textarea>
+                                <div class="error-message"
+                                    style="display: none; color: var(--error-color); font-size: var(--size-caption); margin-top: 4px;">
+                                    Please provide some details about your project.</div>
                             </div>
-                            
+
                             <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Enquiry</button>
                         </form>
                     </div>
@@ -317,7 +372,8 @@
                     <a href="index.html" class="logo" style="margin-bottom: 16px;">
                         <img src="assets/images/logo.svg" alt="StoryMotion" height="60" style="display:block;">
                     </a>
-                    <p style="color: var(--text-muted); font-size: var(--size-caption);">Turning complex ideas into engaging stories through 2D and whiteboard animation.</p>
+                    <p style="color: var(--text-muted); font-size: var(--size-caption);">Turning complex ideas into
+                        engaging stories through 2D and whiteboard animation.</p>
                 </div>
                 <div class="footer-col">
                     <span class="footer-title">Explore</span>
@@ -369,7 +425,7 @@
                     workCards.forEach(card => {
                         // Reset the card state when filtering
                         const detail = card.querySelector('.work-card-detail');
-                        if(detail) {
+                        if (detail) {
                             detail.style.maxHeight = null;
                             detail.style.opacity = 0;
                             detail.style.marginTop = 0;
@@ -423,4 +479,5 @@
         });
     </script>
 </body>
+
 </html>
