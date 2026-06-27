@@ -206,13 +206,14 @@ small { font-size: var(--size-caption); font-weight: var(--weight-caption); }
 
 .btn-outline {
   background-color: transparent;
-  border: 1px solid var(--border-color);
+  border: 1.5px solid var(--text-color);
   color: var(--text-color);
 }
 
 .btn-outline:hover {
-  border-color: var(--primary-color);
-  color: var(--primary-color);
+  background-color: var(--text-color);
+  color: var(--bg-color);
+  border-color: var(--text-color);
 }
 
 .btn-accent {
@@ -311,6 +312,10 @@ small { font-size: var(--size-caption); font-weight: var(--weight-caption); }
   height: 40px;
   border-radius: 50%;
   transition: var(--transition);
+}
+
+.action-btn i {
+  font-size: 1.25rem;
 }
 
 .action-btn:hover {
@@ -425,6 +430,10 @@ small { font-size: var(--size-caption); font-weight: var(--weight-caption); }
   border-top: 1px solid var(--border-color);
 }
 
+.drawer-actions .action-btn i {
+  font-size: 1.4rem;
+}
+
 .services-grid {
   grid-template-columns: repeat(3, 1fr) !important;
 }
@@ -449,7 +458,7 @@ small { font-size: var(--size-caption); font-weight: var(--weight-caption); }
   align-items: flex-start;
 }
 
-@media (max-width: 767px) {
+@media (max-width: 768px) {
   .contact-grid {
     grid-template-columns: 1fr;
   }
@@ -1213,5 +1222,44 @@ small { font-size: var(--size-caption); font-weight: var(--weight-caption); }
 .email-link:hover {
   color: #2dd4bf !important;
   opacity: 0.85;
+}
+
+/* Back to Top */
+.back-to-top {
+  position: fixed;
+  bottom: var(--space-4);
+  right: var(--space-4);
+  width: 44px;
+  height: 44px;
+  background-color: var(--primary-color);
+  color: #FFFFFF !important;
+  border: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transition: var(--transition);
+  z-index: 99;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.back-to-top i {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.back-to-top.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.back-to-top:hover {
+  background-color: var(--accent-color);
+  color: #000000 !important;
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
 }
 
