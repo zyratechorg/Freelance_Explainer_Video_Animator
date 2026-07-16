@@ -78,6 +78,8 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
+  max-width: 100vw;
 }
 
 body {
@@ -89,6 +91,7 @@ body {
   line-height: 1.6;
   transition: background 0.3s, color 0.3s;
   overflow-x: hidden;
+  max-width: 100vw;
 }
 
 /* Typography */
@@ -228,6 +231,18 @@ small { font-size: var(--size-caption); font-weight: var(--weight-caption); }
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
 }
 
+.btn-secondary {
+  background-color: var(--secondary-color);
+  color: var(--primary-color);
+}
+
+.btn-secondary:hover {
+  background-color: #FFFFFF;
+  color: var(--primary-color);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
 /* Header & Nav */
 .header {
   position: fixed;
@@ -350,6 +365,7 @@ small { font-size: var(--size-caption); font-weight: var(--weight-caption); }
   border: none;
   cursor: pointer;
   padding: 8px;
+  flex-shrink: 0;
 }
 
 .hamburger span {
